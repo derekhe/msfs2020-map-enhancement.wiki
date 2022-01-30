@@ -1,5 +1,9 @@
 NOTE: If are using cracked version MSFS, it is not supported! Don't raise any issue here. Only genuine version is supported.
 
+## Where can I find old versions?
+
+https://github.com/derekhe/msfs2020-map-enhancement/releases
+
 ## Host related issue
 This may cause by:
 
