@@ -5,23 +5,29 @@ This may cause by:
 
 ## Host not found
 Check if you have C:\Windows\System32\drivers\etc\hosts file, if not, create a new empty one using notepad
+
 If you install windows in another disk, please try: https://github.com/derekhe/msfs2020-google-map/issues/128#issuecomment-982606827
 Damaged hosts file by other program
+
 Similar issue is https://github.com/derekhe/msfs2020-google-map/issues/54 Please delete the hosts file in C:\Windows\System32\drivers\etc
 
 ## Antivirus
+
 Please disable antivirus or add exception rule for the file. Some references:
 
 https://github.com/derekhe/msfs2020-google-map/issues/66#issuecomment-971497944
 https://github.com/derekhe/msfs2020-google-map/issues/119#issuecomment-980107678
 
 ### Read only permission
+
 Set the hosts file as not read only
 
 ### Slow loading time
+
 You can try start MSFS2020 into main menu and then start this mod. If you still have this issue, please switch another Google server.
 
 ## 443 port is occupied
+
 Related issue:
 
 OSError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions
@@ -29,7 +35,7 @@ Please watch video here to kill any software using 443: https://www.youtube.com/
 
 ## Mkcert command fail
 
-Please reference to: https://github.com/FiloSottile/mkcert/issues/231#issuecomment-695776701:
+Please refer to: https://github.com/FiloSottile/mkcert/issues/231#issuecomment-695776701:
 
 ## I want to return to default bing map
 App should restore to bing map when it close, if not, please delete The following two lines in the C:\Windows\System32\drivers\etc\hosts file:
