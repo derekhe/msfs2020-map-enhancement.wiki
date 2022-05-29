@@ -38,7 +38,7 @@ Please disable antivirus or add exception rule for the file. Some references:
 
 ### Read only permission
 
-Set the hosts file as not read only, also please read the answer here:
+Set the hosts file as not read only, also please refer to here and https://github.com/derekhe/msfs2020-map-enhancement/issues/130#issuecomment-1130916876 and read the answer here:
 
 https://serverfault.com/questions/452268/hosts-file-ignored-how-to-troubleshoot
 
