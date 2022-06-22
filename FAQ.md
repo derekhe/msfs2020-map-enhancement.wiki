@@ -1,5 +1,13 @@
 NOTE: If are using cracked version MSFS, it is not supported! Don't raise any issue here. Only genuine version is supported.
 
+# First thing to do if you have trouble
+
+Because this mod will modify the hosts file, most of the issues are caused by the antivirus protection. Please disable the antivirus and check if any host protection feature is disabled.
+
+The nginx service must work with the correct hosts file to redirect the MSFS2020's network into nginx server then to image server. Please check:
+ * Your user account is a real "Admin" account. Please make sure you have full Admin account.
+ * Hosts modification doesn't apply correctly, it may have several reasons, please have a look at following hosts related section.
+
 # Where can I find old versions?
 
 https://github.com/derekhe/msfs2020-map-enhancement/releases
