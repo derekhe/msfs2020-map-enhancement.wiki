@@ -1,4 +1,7 @@
-NOTE: If are using a cracked version of MSFS, it is not supported! Don't raise any issues here. Only a genuine version is supported.
+# NOTE
+* If are using a cracked version of MSFS, it is not supported! Don't raise any issues here. Only a genuine version is supported.
+* Please always use the latest version
+* Version < 6 is not supported now
 
 # First thing to do if you have trouble
 
