@@ -69,4 +69,5 @@ The app should restore to the bing map when it closes, if not, please delete The
 ```
 
 # Virus report and HTTPS certificate error
+
 Some virus app reports errors and when in the game it promotes for HTTPS certificate error. If so, please add the folder to the whitelist and accept the certificate error. The software is totally open source and you can check every piece of code here.
