@@ -2,11 +2,11 @@ Firstly, thank you very much for donating. Donating is very important for me to 
 
 # Paypal
 
-https://www.paypal.com/paypalme/siconghe?country.x=C2&locale.x=en_US
+<a href="https://www.paypal.com/paypalme/siconghe?country.x=C2&locale.x=en_US" target="_blank">https://www.paypal.com/paypalme/siconghe?country.x=C2&locale.x=en_US</>
 
 # Buy Me A Coffe
 
-https://www.buymeacoffee.com/derekhe
+<a href="https://www.buymeacoffee.com/derekhe" target="_blank">https://www.buymeacoffee.com/derekhe</a>
 
 # Wechat 微信
 
