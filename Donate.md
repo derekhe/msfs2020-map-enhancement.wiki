@@ -2,7 +2,7 @@ Firstly, thank you very much for donating. Donating is very important for me to 
 
 # Paypal
 
-<a href="https://www.paypal.com/paypalme/siconghe?country.x=C2&locale.x=en_US" target="_blank">https://www.paypal.com/paypalme/siconghe?country.x=C2&locale.x=en_US</>
+<a href="https://www.paypal.com/paypalme/siconghe?country.x=C2&locale.x=en_US" target="_blank">https://www.paypal.com/paypalme/siconghe?country.x=C2&locale.x=en_US</a>
 
 # Buy Me A Coffe
 
