@@ -1,1 +1,1 @@
-Welcome to the msfs2020-map-enhancement wiki!
+Welcome to the MSFS2020 Map Enhancement mod wiki!
