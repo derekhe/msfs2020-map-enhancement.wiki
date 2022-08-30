@@ -3,7 +3,7 @@
 * Please always use the latest version
 * Version < 6 is not supported now
 
-# First thing to do if you have trouble
+# First thing to do if you have trouble when start the mod
 
 Because this mod will modify the hosts file, most of the issues are caused by the antivirus protection. Please disable the antivirus and check if any host protection feature is disabled. A restart is also necessary for some antivirus programs.
 
@@ -11,6 +11,15 @@ Please check:
  * Upgrade to latest version, newest version can be found in [FlightSim](https://flightsim.to/file/19345/msfs-2020-google-map-replacement)
  * Your user account is a real "Admin" account. Please make sure you have full Admin account.
  * Hosts modification doesn't apply correctly, it may have several reasons, please have a look at following hosts related section.
+
+# The mod damaged my MSFS2020 and MSFS2020 can't load any images
+
+Please delete The following two lines in the C:\Windows\System32\drivers\etc\hosts file:
+
+```
+127.0.0.1 kh.ssl.ak.tiles.virtualearth.net
+127.0.0.1 khstorelive.azureedge.net
+```
 
 # Where can I find old versions?
 
