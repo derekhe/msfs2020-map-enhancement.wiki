@@ -25,7 +25,7 @@ Please delete The following two lines in the C:\Windows\System32\drivers\etc\hos
 
 https://github.com/derekhe/msfs2020-map-enhancement/releases
 
-## What can this mod do and what can't?
+# What can this mod do and what can't?
 
 Can:
 
@@ -48,7 +48,7 @@ Check if you have `C:\Windows\System32\drivers\etc\hosts` file, if not, create a
 
 A similar issue is https://github.com/derekhe/msfs2020-google-map/issues/54 Please delete the hosts file in C:\Windows\System32\drivers\etc
 
-## Antivirus
+# Antivirus
 
 Please disable the antivirus or add an exception rule for the file. Some references:
 
@@ -56,7 +56,7 @@ Please disable the antivirus or add an exception rule for the file. Some referen
 
 > https://github.com/derekhe/msfs2020-google-map/issues/119#issuecomment-980107678
 
-### Read-only permission
+## Read-only permission
 
 Set the hosts file as not read-only, also please refer to here and https://github.com/derekhe/msfs2020-map-enhancement/issues/130#issuecomment-1130916876 and read the answer here:
 
@@ -69,14 +69,8 @@ https://serverfault.com/questions/452268/hosts-file-ignored-how-to-troubleshoot
 OSError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions
 Please watch the video here to kill any software using 443: https://www.youtube.com/watch?v=GMcptMj4jx8
 
-## I want to return to the default bing map
-The app should restore to the bing map when it closes, if not, please delete The following two lines in the C:\Windows\System32\drivers\etc\hosts file:
-
-```
-127.0.0.1 kh.ssl.ak.tiles.virtualearth.net
-127.0.0.1 khstorelive.azureedge.net
-```
-
 # Virus report and HTTPS certificate error
 
 Some virus app reports errors and when in the game it promotes for HTTPS certificate error. If so, please add the folder to the whitelist and accept the certificate error. The software is totally open source and you can check every piece of code here.
+
+Because this app needs to modify hosts file, need administrator permission, and needs to install a root certificate, some antivirus may report virus. You can add this app to the whitelist to avoid this. If you are afraid that it contains virus, please upload the app into this website to check: https://virustotal.com If you are still not sure, please stop using this app.
