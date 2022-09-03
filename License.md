@@ -1,11 +1,11 @@
-To get a license, please write an email to hesicong (at) gmail.com
+To get a pro license, please write an email to hesicong (at) gmail.com
 The license creation is done manually, the expect time is within 48 hours.
 
 Email template:
 
 * Name: xxx
 * Email: xyz@abc.com
-* DeviceID: 
+* DeviceID:
 * LicenceType: Trail or Standard
 * Standard only:
 * Pay channel: Paypal/buymeacoffee
@@ -23,3 +23,5 @@ Please use one of these link to purchase and give me the transaction id:
 
 * [https://www.buymeacoffee.com/derekhe](https://www.buymeacoffee.com/derekhe)
 * [https://paypal.me/siconghe?country.x=C2&locale.x=en_US](https://paypal.me/siconghe?country.x=C2&locale.x=en_US)
+
+For people who donated before, please give me the transaction id you donated, I will create a 1 year license for you.
