@@ -18,7 +18,7 @@ Trail license is valid for 7 days to help you experience pro features. If you li
 
 ## Standard license
 
-If you are satisfy with the pro features using trail license, you can purchase a standard license. The price is 20$/license/year.
+If you are satisfy with the pro features using trail license, you can purchase a standard license. The price is 25$/license/year.
 Please use one of these link to purchase and give me the transaction id:
 
 * [https://www.buymeacoffee.com/derekhe](https://www.buymeacoffee.com/derekhe)
