@@ -30,3 +30,6 @@ Your map provider's url, `{x}` `{y}` `{z}` are the placeholders for the tile num
 
 In the example is ArcGIS's invalid content's MD5, which is [this image](https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/100/200/300). When the mod detects it is an invalid content using this MD5, it will skip loading the satellite image.
 
+### SupportHDLod
+
+If your satellite image has higher levels and can be used to provide HDLod, you can turn it on.
