@@ -1,4 +1,5 @@
-To get a license, please write an email to derekhe at april1985.com
+To get a license, please write an email to hesicong (at) gmail.com
+The license creation is done manually, the expect time is within 48 hours.
 
 Email template:
 
