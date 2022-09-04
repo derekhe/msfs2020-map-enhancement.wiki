@@ -29,9 +29,10 @@ Please use one of these links to purchase and give me the transaction id. For pe
   * Select "Send" money with 30$
 
 * Chinese users (中国用户到闲鱼）
-  闲鱼搜索“MSFS2020 授权”，认准昵称MSFS2020。
+方法一：闲鱼搜索“MSFS2020 授权”，认准昵称MSFS2020。
   * 30天授权
   * <img src="https://user-images.githubusercontent.com/1734077/188308104-0d4456b6-8fa4-48ab-bc9b-d94e9d079d59.jpg" width="550px"/>
 
   * 一年授权
   * <img src="https://user-images.githubusercontent.com/1734077/188308114-885a7291-92dd-43ac-b922-e905c629f85a.jpg" width="550px"/>
+方法二：加微信好友bcdata，然后转账开通。
