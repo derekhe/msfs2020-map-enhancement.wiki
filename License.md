@@ -27,5 +27,3 @@ Please use one of these links to purchase and give me the transaction id. For pe
 
 * [https://paypal.me/siconghe?country.x=C2&locale.x=en_US](https://paypal.me/siconghe?country.x=C2&locale.x=en_US)
   * Select "Send" money with 30$
-* For Chinese users: 中国用户请使用闲鱼：
-<img src="https://user-images.githubusercontent.com/1734077/188265321-99a5a5c6-806e-48da-b22c-107cce49687d.jpg" width=300px />
