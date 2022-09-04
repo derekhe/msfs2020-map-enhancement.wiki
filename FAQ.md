@@ -25,6 +25,14 @@ Please delete The following two lines in the C:\Windows\System32\drivers\etc\hos
 
 https://github.com/derekhe/msfs2020-map-enhancement/releases
 
+# Image loading issue
+The mod starts correctly and it loads 1 image. But there is no traffic when flying in the game.
+
+**Please make sure this setting is ON:**
+
+![image](https://user-images.githubusercontent.com/1734077/188293999-ff6c960a-f346-4e7c-a230-c0e6fa6c6fe9.png)
+
+
 # Image quality issue
 
 ## Common
