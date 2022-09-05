@@ -1,3 +1,5 @@
+Chinese users: 中国用户请参考这里：https://jinshuju.net/f/jshdGm
+
 To get a pro license, please write an email to hesicong (at) gmail.com
 The license creation is done manually, the expect time is within 48 hours.
 
