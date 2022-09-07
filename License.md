@@ -3,7 +3,7 @@
 - 30 Days license - 5$
 - Annual license (365 days) - 30$
 
-Please use one of these links to purchase and give me the transaction id. For people who donated before, please give me the transaction id you donated, I will create a 1-year license for you.
+Please use one of these links to purchase and give me the transaction id. For people who donated before (2022,Sep 6th), please give me the transaction id you donated, and I will create a 1-year license for you.
 
 * [https://www.buymeacoffee.com/derekhe](https://www.buymeacoffee.com/derekhe)
   * Input 6 in the num of coffee
