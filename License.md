@@ -1,26 +1,8 @@
-Chinese users: 中国用户请参考这里：https://jinshuju.net/f/jshdGm
-
-To get a pro license, please write an email to hesicong (at) gmail.com
-The license creation is done manually, the expect time is within 48 hours.
-
-Email template:
-
-* Name: xxx
-* Email: xyz@abc.com
-* DeviceID:
-* LicenceType: Trail or Standard
-* Standard only:
-* Pay channel: Paypal/buymeacoffee
-* TransactionId: xyz
 
 # License type
-## Trail license
+- 30 Days license - 5$
+- Annual license (365 days) - 30$
 
-The trail license is valid for 7 days to help you experience pro features. If you like it you should purchase a standard license.
-
-## Standard license
-
-If you are satisfied with the pro features using trial license, you can purchase a standard license. The price is 30$/license/year.
 Please use one of these links to purchase and give me the transaction id. For people who donated before, please give me the transaction id you donated, I will create a 1-year license for you.
 
 * [https://www.buymeacoffee.com/derekhe](https://www.buymeacoffee.com/derekhe)
@@ -30,6 +12,14 @@ Please use one of these links to purchase and give me the transaction id. For pe
 * [https://paypal.me/siconghe?country.x=C2&locale.x=en_US](https://paypal.me/siconghe?country.x=C2&locale.x=en_US)
   * Select "Send" money with 30$
 
-* Chinese users (中国用户到闲鱼）
+# Request license
+
+After your payment, please fill the google form here: https://forms.gle/knVZ8Jfrac1UKwa2A
+
+# Chinese users (中国用户到闲鱼）
+
 方法一：闲鱼搜索“MSFS2020 授权”，认准昵称MSFS2020。
+
 方法二：如果不方便用闲鱼，可加微信好友bcdata，然后转账开通。
+
+使用方法等请参考这里：https://jinshuju.net/f/jshdGm
