@@ -23,3 +23,19 @@ After your payment, please fill the google form here: https://forms.gle/knVZ8Jfr
 方法二：如果不方便用闲鱼，可加微信好友bcdata，然后转账开通。
 
 使用方法等请参考这里：https://jinshuju.net/f/jshdGm
+
+# How to use the license
+
+After you receive the *.lic through email, please download it and open the latest app.
+
+Then please navigate to "License" tab and "Open license file", select the *.lic file you downloaded.
+![image](https://user-images.githubusercontent.com/1734077/189319874-7bf6af5c-2c59-4bbb-85f7-5b7b98bbc48c.png)
+
+After successfully opening the license, you will see something like this:
+![image](https://user-images.githubusercontent.com/1734077/189320055-e8867ec7-b9bd-4f04-a119-93bccc33c673.png)
+
+Then all pro version features should be enabled.
+
+
+
+
