@@ -33,3 +33,7 @@ In the example is ArcGIS's invalid content's MD5, which is [this image](https://
 ### SupportHDLod
 
 If your satellite image has higher levels and can be used to provide HDLod, you can turn it on.
+
+## Image-adjustment feature
+
+https://github.com/derekhe/msfs2020-map-enhancement/wiki/Image-adjustment
