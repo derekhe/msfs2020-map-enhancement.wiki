@@ -11,8 +11,12 @@ This mod just provides a way for you to inject any map into the map. Please firs
 
 * Open Chrome
 * Open Duckduckgo which provides a map from apple: https://duckduckgo.com/?q=map&va=b&t=hc&ia=web&iaxm=maps
-* Open developer mode in Chrome by pressing F12
+* Open developer mode in Chrome by pressing F12 and switch to network view
+
+![image](https://user-images.githubusercontent.com/1734077/190183285-586593d1-e7c6-4148-891f-17951651d6e0.png)
+
 * Switch the map to "Satellite"
+
 ![image](https://user-images.githubusercontent.com/1734077/189466342-62bad1d9-2935-4e12-9bee-c6f8289f79bc.png)
 * You will see images are loading 
 ![image](https://user-images.githubusercontent.com/1734077/189466419-5b2247ec-69c1-4456-a199-d09dc9cb4dfa.png)
