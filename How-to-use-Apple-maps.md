@@ -1,6 +1,13 @@
+
 # Warning
 
 This mod just provides a way for you to inject any map into the map. Please first get permission for the map provider and then uses the maps.
+
+# For version >= 6.1.7
+
+You don't need the following steps now, just enable pro version and it will show up in the start page.
+
+# For version <6.1.7
 
 # Prerequisite
 * Use the latest version
