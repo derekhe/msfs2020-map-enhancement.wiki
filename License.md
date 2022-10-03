@@ -36,6 +36,9 @@ After successfully opening the license, you will see something like this:
 
 Then all pro version features should be enabled.
 
+# Ask for help
 
+If you haven't received the email beyond 48 hours, please:
 
-
+* Check if it is in your spam email
+* Contact hesicong at gmail.com 
