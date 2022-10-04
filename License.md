@@ -14,13 +14,9 @@ Please use one of these links to purchase and give me the transaction id. For pe
 
 After your payment, please fill the google form here otherwise I can't send you the license: https://forms.gle/knVZ8Jfrac1UKwa2A
 
-# Chinese users (中国用户到闲鱼）
+# Chinese users (中国用户到淘宝）
 
-方法一：闲鱼搜索“MSFS2020 授权”，认准昵称MSFS2020。
 
-方法二：如果不方便用闲鱼，可加微信好友bcdata，然后转账开通。
-
-使用方法等请参考这里：https://jinshuju.net/f/jshdGm
 
 # How to use the license
 
