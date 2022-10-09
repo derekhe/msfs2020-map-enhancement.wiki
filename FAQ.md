@@ -45,9 +45,10 @@ The mod starts correctly and it loads 1 image. But there is no traffic when flyi
 ## Common
 
 When you are facing an image quality issue, please try the following:
-* Clear the cache inside the mod
-* Clear and disable the rolling cache inside the game
+* Clear the cache inside the mod.
+* Clear and disable the rolling cache inside the game.
 * Check the map to see if the map provider has an image quality issue. This mod provides as is an image from map providers.
+* If you have <=16GB memory, it may caused by not enough memory.
 
 ## All maps
 
