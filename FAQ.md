@@ -21,11 +21,16 @@ Please delete The following two lines in the C:\Windows\System32\drivers\etc\hos
 127.0.0.1 khstorelive.azureedge.net
 ```
 
-# Where can I find old versions?
+# Game crash
 
-https://github.com/derekhe/msfs2020-map-enhancement/releases
+Theoretically this mod can't crash the game, if you have problems, please:
+* If there is a recent SU update, please check if any bugs it brings together
+* After a SU update, please check if your community mod has problem.
+* Upgrade your graphics card driver
+* If you are overclocked, please check your hardware.
 
 # Image loading issue
+
 The mod starts correctly and it loads 1 image. But there is no traffic when flying in the game.
 
 **The mod MUST start before you start MSFS2020. Don't run it while your MSFS2020 is running.**
