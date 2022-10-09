@@ -37,8 +37,19 @@ The mod starts correctly and it loads 1 image. But there is no traffic when flyi
 
 **Please make sure this setting is ON:**
 
-![image](https://user-images.githubusercontent.com/1734077/188293999-ff6c960a-f346-4e7c-a230-c0e6fa6c6fe9.png)
+![image](https://user-images.githubusercontent.com/1734077/194753018-69b88947-8f5a-4f23-800a-a7ff8a00fefc.png)
 
+And rolling cache is off
+
+![image](https://user-images.githubusercontent.com/1734077/194753025-2d741eef-430f-400f-86a4-3dbd48ee9b76.png)
+
+And check you are online:
+
+![image](https://user-images.githubusercontent.com/1734077/194753044-0de0a926-1421-4d67-af18-69f16ef2bb76.png)
+
+For Chinese system, Also check your system's region is set to English or use Beta (UTF-8) support 
+
+<img src="https://user-images.githubusercontent.com/1734077/194753103-9f985513-d948-4b52-9f03-66a27b443c40.png" width="320"/>
 
 # Image quality issue
 
