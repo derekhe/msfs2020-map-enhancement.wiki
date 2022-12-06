@@ -16,7 +16,7 @@ After your payment, please fill the google form here otherwise I can't send you 
 
 # Chinese users (中国用户到淘宝）
 
-
+Please use taobao: https://shop112360416.taobao.com/?spm=1700l.7195193.1997079397.2.382121c8H2LaGV
 
 # How to use the license
 
