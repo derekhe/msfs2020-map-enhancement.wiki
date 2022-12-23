@@ -36,3 +36,7 @@ If you haven't received the email beyond 48 hours, please:
 
 * Check if it is in your spam email
 * Contact hesicong at gmail.com 
+
+# Ask for refund
+
+If you are not satisfied with the pro license, please tell me why and I will give you a refund. The refund period is 7 days after I sent out the license.
