@@ -29,12 +29,14 @@ Please use taobao: https://shop112360416.taobao.com/?spm=1700l.7195193.199707939
 After you receive the *.lic through email, please download it and open the latest app.
 
 Then please navigate to "License" tab and "Open license file", select the *.lic file you downloaded.
-![image](https://user-images.githubusercontent.com/1734077/189319874-7bf6af5c-2c59-4bbb-85f7-5b7b98bbc48c.png)
+![image](https://user-images.githubusercontent.com/1734077/209959206-85fdc186-7b62-4a38-a473-cb207aefa169.png)
 
 After successfully opening the license, you will see something like this:
-![image](https://user-images.githubusercontent.com/1734077/189320055-e8867ec7-b9bd-4f04-a119-93bccc33c673.png)
+![image](https://user-images.githubusercontent.com/1734077/209959483-a7951596-916b-486f-a737-de631a4b28c8.png)
 
 Then all pro version features should be enabled.
+
+![image](https://user-images.githubusercontent.com/1734077/209959521-e9418c77-6a5b-45a5-90ce-613b4f478b9e.png)
 
 # Ask for help
 
