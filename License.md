@@ -12,7 +12,13 @@ Please use one of these links to purchase and give me the transaction id. For pe
 * [https://paypal.me/siconghe?country.x=C2&locale.x=en_US](https://paypal.me/siconghe?country.x=C2&locale.x=en_US)
   * Select "Send" money with 30$
 
-After your payment, please fill the google form here otherwise I can't send you the license: https://forms.gle/knVZ8Jfrac1UKwa2A
+After your payment, please fill the form otherwise I can't send you the license: 
+
+* Auto license generator
+http://license.aiflygo.com:10000/app/license#/request
+
+* Manual license generator (As a fallback if above link fails)
+https://forms.gle/knVZ8Jfrac1UKwa2A
 
 # Chinese users (中国用户到淘宝）
 
