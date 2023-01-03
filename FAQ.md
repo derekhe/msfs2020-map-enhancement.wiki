@@ -64,6 +64,7 @@ When you are facing an image quality issue, please try the following:
 ## All maps
 
 Because the map tiles may have different colors in different layers, MSFS2020 may first load higher layers (which is what you see in the sky). 
+
 ![image](https://user-images.githubusercontent.com/1734077/187676084-e43bd58d-01c6-4411-ad11-8131d2c07990.png)
 
 MSFS2020 will continue to load lower layers which are more detailed and need some time to load. So during your flight, you will see some tiles appear differently, especially fly with a high attitude.
@@ -74,13 +75,16 @@ To fix this, you can set your "terrian details" higher than 200. 400 is best but
 
 ## Google
 * You may see google copyright (Google 20xx) on the map when flying in HighLOD mod. I can't remove this and if you don't like it, please disable the HighLOD.
+
 ![image](https://user-images.githubusercontent.com/1734077/187675991-b65215d9-d0cb-4538-b91f-2d60f2e9ec63.png)
 
 * You may see in some city area is brighter and bluer than urban areas somewhere. For example: https://www.google.com/maps/@51.1659465,6.3662235,8042m/data=!3m1!1e3 
+
 ![image](https://user-images.githubusercontent.com/1734077/187675284-59709b67-a0d5-4c64-97d1-50a00a035511.png)
 
 This is because google has photogrammetry (3d building) in these areas. I can't fix this.
 https://www.google.com/maps/@51.146285,6.363364,322a,35y,360h,70.19t/data=!3m1!1e3
+
 ![image](https://user-images.githubusercontent.com/1734077/187675573-cc4d7ab4-0de5-4610-b9dd-9810a07490d1.png)
 
 ## ArcGIS
