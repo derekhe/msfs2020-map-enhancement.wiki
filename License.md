@@ -29,11 +29,18 @@ Then please navigate to "License" tab and "Open license file", select the *.lic 
 ![image](https://user-images.githubusercontent.com/1734077/209959206-85fdc186-7b62-4a38-a473-cb207aefa169.png)
 
 After successfully opening the license, you will see something like this:
+
 ![image](https://user-images.githubusercontent.com/1734077/209959483-a7951596-916b-486f-a737-de631a4b28c8.png)
 
 Then all pro version features should be enabled.
 
 ![image](https://user-images.githubusercontent.com/1734077/209959521-e9418c77-6a5b-45a5-90ce-613b4f478b9e.png)
+
+# Change device id
+
+If your device id changed because of reinstall system or change hardware, please use this form to get a new license:
+
+http://license.aiflygo.com:10000/app/license#/renew
 
 # Ask for help
 
