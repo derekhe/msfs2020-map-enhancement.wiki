@@ -1,3 +1,4 @@
+## **License server is under maintenance and will be back at Feb 12th**
 
 # License type
 - 30 Days license - 5$
