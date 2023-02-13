@@ -1,6 +1,4 @@
-# Chinese users (中国用户到淘宝）
-
-Please use taobao: https://shop112360416.taobao.com/?spm=1700l.7195193.1997079397.2.382121c8H2LaGV
+For Chinese users (中国用户到淘宝）please use taobao: https://shop112360416.taobao.com/?spm=1700l.7195193.1997079397.2.382121c8H2LaGV
 
 # License type
 - 30 Days license - 5$
