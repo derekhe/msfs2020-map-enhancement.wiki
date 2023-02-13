@@ -1,3 +1,7 @@
+# Chinese users (中国用户到淘宝）
+
+Please use taobao: https://shop112360416.taobao.com/?spm=1700l.7195193.1997079397.2.382121c8H2LaGV
+
 # License type
 - 30 Days license - 5$
 - Annual license (365 days) - 30$
@@ -14,10 +18,6 @@ Please use one of these links to purchase and give me the transaction id. For pe
 After your payment, please fill the form otherwise I can't send you the license: 
 
 * Auto license generator https://license.aiflygo.com/app/license/newlicense-63e73894b66be413a3e09bde
-
-# Chinese users (中国用户到淘宝）
-
-Please use taobao: https://shop112360416.taobao.com/?spm=1700l.7195193.1997079397.2.382121c8H2LaGV
 
 # How to use the license
 
