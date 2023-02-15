@@ -38,6 +38,10 @@ If your device id changed because of reinstall system or change hardware, please
 
 https://license.aiflygo.com/app/license/renew-63e74582b66be413a3e09bed
 
+# Continue subscription
+
+Please fill the above new request form again, the process is same as you buy a new one.
+
 # Ask for help
 
 If you haven't received the email beyond 48 hours, please:
