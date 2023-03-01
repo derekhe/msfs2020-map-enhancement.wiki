@@ -1,3 +1,7 @@
+**For new users:**
+
+**Please hold on buying any new license. There is a beta 1.31.19.0 version has a big change and this mod won't work for it now (or in future). I'm trying to fix this (not sure if I can fix it or not). During this time, please do not request a new license.**
+
 # Step 1: Purchase and fill the details
 
 Please use this link to pay and fill the details: https://license.aiflygo.com/app/license/newlicense-63e73894b66be413a3e09bde
