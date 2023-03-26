@@ -12,14 +12,27 @@ Please check:
  * Your user account is a real "Admin" account. Please make sure you have full Admin account.
  * Hosts modification doesn't apply correctly, it may have several reasons, please have a look at following hosts related section.
 
-# The mod damaged my MSFS2020 and MSFS2020 can't load any images
+# Setup checks
 
-Please delete The following two lines in the C:\Windows\System32\drivers\etc\hosts file:
+The mod starts correctly and it loads 1 image. But there is no traffic when flying in the game.
 
-```
-127.0.0.1 kh.ssl.ak.tiles.virtualearth.net
-127.0.0.1 khstorelive.azureedge.net
-```
+**The mod MUST start before you start MSFS2020. Don't run it while your MSFS2020 is running.**
+
+**Please make sure this setting is ON:**
+
+![image](https://user-images.githubusercontent.com/1734077/194753018-69b88947-8f5a-4f23-800a-a7ff8a00fefc.png)
+
+And rolling cache is off
+
+![image](https://user-images.githubusercontent.com/1734077/194753025-2d741eef-430f-400f-86a4-3dbd48ee9b76.png)
+
+And check you are online:
+
+![image](https://user-images.githubusercontent.com/1734077/194753044-0de0a926-1421-4d67-af18-69f16ef2bb76.png)
+
+For Chinese system, Also check your system's region is set to English or use Beta (UTF-8) support 
+
+<img src="https://user-images.githubusercontent.com/1734077/194753103-9f985513-d948-4b52-9f03-66a27b443c40.png" width="320"/>
 
 # 443 or 42098 port is occupied
 
@@ -44,28 +57,6 @@ Or
 net stop winnat
 net start winnat
 ```
-
-# Image loading issue
-
-The mod starts correctly and it loads 1 image. But there is no traffic when flying in the game.
-
-**The mod MUST start before you start MSFS2020. Don't run it while your MSFS2020 is running.**
-
-**Please make sure this setting is ON:**
-
-![image](https://user-images.githubusercontent.com/1734077/194753018-69b88947-8f5a-4f23-800a-a7ff8a00fefc.png)
-
-And rolling cache is off
-
-![image](https://user-images.githubusercontent.com/1734077/194753025-2d741eef-430f-400f-86a4-3dbd48ee9b76.png)
-
-And check you are online:
-
-![image](https://user-images.githubusercontent.com/1734077/194753044-0de0a926-1421-4d67-af18-69f16ef2bb76.png)
-
-For Chinese system, Also check your system's region is set to English or use Beta (UTF-8) support 
-
-<img src="https://user-images.githubusercontent.com/1734077/194753103-9f985513-d948-4b52-9f03-66a27b443c40.png" width="320"/>
 
 # Image quality issue
 
@@ -127,6 +118,16 @@ Theoretically this mod can't crash the game, if you have problems, please:
 * After a SU update, please check if your community mod has problem.
 * Upgrade your graphics card driver
 * If you are overclocked, please check your hardware.
+
+# The mod damaged my MSFS2020 and MSFS2020 can't load any images
+
+Please delete The following two lines in the C:\Windows\System32\drivers\etc\hosts file:
+
+```
+127.0.0.1 kh.ssl.ak.tiles.virtualearth.net
+127.0.0.1 khstorelive.azureedge.net
+```
+
 
 # Host related issue
 
