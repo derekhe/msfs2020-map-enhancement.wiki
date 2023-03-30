@@ -131,6 +131,8 @@ Please delete The following two lines in the C:\Windows\System32\drivers\etc\hos
 
 # Host related issue
 
+If you experience host related issue, you can try to delete `C:\Windows\System32\drivers\etc\hosts` file and create a new one and then retry.
+
 ## Host not found
 
 Check if you have `C:\Windows\System32\drivers\etc\hosts` file, if not, create a new empty one using notepad
