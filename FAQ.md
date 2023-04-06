@@ -122,41 +122,54 @@ Theoretically this mod can't crash the game, if you have problems, please:
 
 # The mod damaged my MSFS2020 and MSFS2020 can't load any images
 
-Please delete The following two lines in the C:\Windows\System32\drivers\etc\hosts file:
+## How to fix it
 
-```
-127.0.0.1 kh.ssl.ak.tiles.virtualearth.net
-127.0.0.1 khstorelive.azureedge.net
-```
+1. Go to the following directory:
+    
+    ```
+    C:\Windows\System32\drivers\etc
+    ```
 
-# Host related issue
+2. Open the `hosts` file with Notepad.
 
-If you experience host related issue, you can try to delete `C:\Windows\System32\drivers\etc\hosts` file and create a new one and then retry.
+3. Delete the following two lines:
+    
+    ```
+    127.0.0.1 kh.ssl.ak.tiles.virtualearth.net
+    127.0.0.1 khstorelive.azureedge.net
+    ```
 
-## Host not found
+4. Save the file and close Notepad.
 
-Check if you have `C:\Windows\System32\drivers\etc\hosts` file, if not, create a new empty one using notepad
+5. Restart your computer.
+
+# Hosts file issues
 
 ## Damaged hosts file by other programs
 
-A similar issue is https://github.com/derekhe/msfs2020-google-map/issues/54 Please delete the hosts file in C:\Windows\System32\drivers\etc
+If the hosts file is damaged by other programs, you may need to delete it and create a new one.
 
-# Antivirus
+## Antivirus
 
-Please disable the antivirus or add an exception rule for the file. Some references:
-
-> https://github.com/derekhe/msfs2020-google-map/issues/66#issuecomment-971497944
-
-> https://github.com/derekhe/msfs2020-google-map/issues/119#issuecomment-980107678
+If you have an antivirus program installed, it may be blocking the hosts file. To check this, open your antivirus program and disable it temporarily. Then, try to open the hosts file. If it opens, then your antivirus program was the problem. You can either disable it permanently or add an exception rule for the hosts file.
 
 ## Read-only permission
 
-Set the hosts file as not read-only, also please refer to here and https://github.com/derekhe/msfs2020-map-enhancement/issues/130#issuecomment-1130916876 and read the answer here:
+If the hosts file is set to read-only, you will not be able to edit it. To change this, follow these steps:
 
-https://serverfault.com/questions/452268/hosts-file-ignored-how-to-troubleshoot
+1. Right-click the hosts file and select Properties.
+2. Click the Security tab.
+3. Click Edit.
+4. Select your user account and click Full Control.
+5. Click OK.
+6. Click OK again.
 
 # Virus report and HTTPS certificate error
 
-Some virus app reports errors and when in the game it promotes for HTTPS certificate error. If so, please add the folder to the whitelist and accept the certificate error. The software is totally open source and you can check every piece of code here.
+Some antivirus programs may report this software as a virus. This is because the software needs to modify the hosts file, install a root certificate, and run with administrator privileges. 
 
-Because this app needs to modify hosts file, need administrator permission, and needs to install a root certificate, some antivirus may report virus. You can add this app to the whitelist to avoid this. If you are afraid that it contains virus, please upload the app into this website to check: https://virustotal.com If you are still not sure, please stop using this app.
+If you are concerned about the virus reports, you can add the software to your antivirus program's whitelist. You can also try uploading the software to VirusTotal to get a second opinion.
+
+If you are still not sure, you can stop using the software. However, we believe that the software is safe and useful, and we encourage you to give it a try.
+
+We hope this information is helpful. If you have any further questions, please feel free to contact us.
