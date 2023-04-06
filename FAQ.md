@@ -1,16 +1,16 @@
 # NOTE
-* If are using a cracked version of MSFS, it is not supported! Don't raise any issues here. Only a genuine version is supported.
-* Please always use the latest version. Check this page for latest one: https://github.com/derekhe/msfs2020-map-enhancement/releases
+* If you are using a cracked version of MSFS, it is not supported! Only a genuine version is supported.
+* Please always use the latest version. Check this page for the latest one: https://github.com/derekhe/msfs2020-map-enhancement/releases
 * Version < 6 is not supported now
 
-# First thing to do if you have trouble when start the mod
+# First thing to do if you have trouble when starting the mod
 
-Because this mod will modify the hosts file, most of the issues are caused by the antivirus protection. Please disable the antivirus and check if any host protection feature is disabled. A restart is also necessary for some antivirus programs.
+Most issues are caused by antivirus protection because this mod modifies the hosts file. Please disable your antivirus and check if any host protection feature is disabled. A restart is also necessary for some antivirus programs.
 
 Please check:
- * Upgrade to latest version, newest version can be found in [FlightSim](https://flightsim.to/file/19345/msfs-2020-google-map-replacement)
- * Your user account is a real "Admin" account. Please make sure you have full Admin account.
- * Hosts modification doesn't apply correctly, it may have several reasons, please have a look at following hosts related section.
+ * Upgrade to the latest version. The newest version can be found in [FlightSim](https://flightsim.to/file/19345/msfs-2020-google-map-replacement)
+ * Your user account is a real "Admin" account. Please make sure you have a full Admin account.
+ * Hosts modification doesn't apply correctly. It may have several reasons. Please have a look at the following hosts related section.
 
 # Setup checks
 
@@ -18,19 +18,19 @@ The mod starts correctly and it loads 1 image. But there is no traffic when flyi
 
 **The mod MUST start before you start MSFS2020. Don't run it while your MSFS2020 is running.**
 
-**Please make sure this setting is ON:**
+Please make sure this setting is ON:
 
 ![image](https://user-images.githubusercontent.com/1734077/194753018-69b88947-8f5a-4f23-800a-a7ff8a00fefc.png)
 
-And rolling cache is off
+And rolling cache is off:
 
 ![image](https://user-images.githubusercontent.com/1734077/194753025-2d741eef-430f-400f-86a4-3dbd48ee9b76.png)
 
-And check you are online:
+Also, check that you are online:
 
 ![image](https://user-images.githubusercontent.com/1734077/194753044-0de0a926-1421-4d67-af18-69f16ef2bb76.png)
 
-For Chinese system, Also check your system's region is set to English or use Beta (UTF-8) support 
+For Chinese systems, make sure your system's region is set to English or use Beta (UTF-8) support:
 
 <img src="https://user-images.githubusercontent.com/1734077/194753103-9f985513-d948-4b52-9f03-66a27b443c40.png" width="320"/>
 
@@ -38,14 +38,15 @@ For Chinese system, Also check your system's region is set to English or use Bet
 
 ## Related issue:
 
-OSError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions
-Please watch the video here to kill any software using 443 or 42098: https://www.youtube.com/watch?v=GMcptMj4jx8
+OSError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions.
+
+Please watch this video to learn how to kill any software using 443 or 42098: https://www.youtube.com/watch?v=GMcptMj4jx8
 
 ## Hyper-V reserved ports
 
-[Please refer to here](https://stackoverflow.com/questions/58216537/what-is-administered-port-exclusions-in-windows-10)
+[Please refer to this link](https://stackoverflow.com/questions/58216537/what-is-administered-port-exclusions-in-windows-10) for more information.
 
-You can try run this command in PowerShell in administrator mode to exclude these ports
+You can try running this command in PowerShell in administrator mode to exclude these ports:
 
 ```
 netsh int ipv4 add excludedportrange protocol=tcp startport=42000 numberofports=100
@@ -70,29 +71,29 @@ When you are facing an image quality issue, please try the following:
 
 ## All maps
 
-Because the map tiles may have different colors in different layers, MSFS2020 may first load higher layers (which is what you see in the sky). 
+Because the map tiles may have different colors in different layers, MSFS2020 may first load higher layers (which is what you see in the sky).
 
 <img src="https://user-images.githubusercontent.com/1734077/187676084-e43bd58d-01c6-4411-ad11-8131d2c07990.png" height="300"/>
 
 MSFS2020 will continue to load lower layers which are more detailed and need some time to load. So during your flight, you will see some tiles appear differently, especially fly with a high attitude.
 
-<image src="https://user-images.githubusercontent.com/1734077/187676460-9e25a1f0-2263-4b06-8519-256ec60d0031.png" height="300"/>
+<img src="https://user-images.githubusercontent.com/1734077/187676460-9e25a1f0-2263-4b06-8519-256ec60d0031.png" height="300"/>
 
 To fix this, you can set your "terrain details" higher than 200. 400 is best but still can't fix this in some area.
 
 ## Google
 * You may see google copyright (Google 20xx) on the map when flying in HighLOD mod. I can't remove this and if you don't like it, please disable the HighLOD.
 
-<image src="https://user-images.githubusercontent.com/1734077/187675991-b65215d9-d0cb-4538-b91f-2d60f2e9ec63.png" height="300"/>
+<img src="https://user-images.githubusercontent.com/1734077/187675991-b65215d9-d0cb-4538-b91f-2d60f2e9ec63.png" height="300"/>
 
-* You may see in some city area is brighter and bluer than urban areas somewhere. For example: https://www.google.com/maps/@51.1659465,6.3662235,8042m/data=!3m1!1e3 
+* You may see in some city area is brighter and bluer than urban areas somewhere. For example: https://www.google.com/maps/@51.1659465,6.3662235,8042m/data=!3m1!1e3
 
-<image src="https://user-images.githubusercontent.com/1734077/187675284-59709b67-a0d5-4c64-97d1-50a00a035511.png" height="300"/>
+<img src="https://user-images.githubusercontent.com/1734077/187675284-59709b67-a0d5-4c64-97d1-50a00a035511.png" height="300"/>
 
 This is because google has photogrammetry (3d building) in these areas. I can't fix this.
 https://www.google.com/maps/@51.146285,6.363364,322a,35y,360h,70.19t/data=!3m1!1e3
 
-<image src="https://user-images.githubusercontent.com/1734077/187675573-cc4d7ab4-0de5-4610-b9dd-9810a07490d1.png" height="300"/>
+<img src="https://user-images.githubusercontent.com/1734077/187675573-cc4d7ab4-0de5-4610-b9dd-9810a07490d1.png" height="300"/>
 
 ## ArcGIS
 
