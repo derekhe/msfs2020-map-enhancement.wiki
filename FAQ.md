@@ -129,7 +129,6 @@ Please delete The following two lines in the C:\Windows\System32\drivers\etc\hos
 127.0.0.1 khstorelive.azureedge.net
 ```
 
-
 # Host related issue
 
 If you experience host related issue, you can try to delete `C:\Windows\System32\drivers\etc\hosts` file and create a new one and then retry.
