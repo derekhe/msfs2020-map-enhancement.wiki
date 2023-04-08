@@ -1,8 +1,20 @@
-# Step 1: Purchase and fill the details
+# For Chinese user
+
+中国用户请到官方淘宝店购买，链接https://shop112360416.taobao.com/?spm=1700l.7195193.1997079397.2.382121c8H2LaGV
+
+请勿相信任何闲鱼等平台，已经有朋友购买所谓破解版被骗，请务必注意！
+
+用户QQ群：756035791
+
+# For international user
+
+Please follow the steps below
+
+## Step 1: Purchase and fill the details
 
 Please use this link to pay and fill the details: https://license.aiflygo.com/app/license/newlicense-63e73894b66be413a3e09bde
 
-# Step 2: How to use the license
+## Step 2: How to use the license
 
 After you receive the *.lic through email, please download it and open the latest app.
 
