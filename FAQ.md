@@ -65,6 +65,10 @@ net stop winnat
 net start winnat
 ```
 
+# Image not load
+
+If the image is not loading, please remove your hosts file and create a new one.
+
 # Image quality issue
 
 ## Common
