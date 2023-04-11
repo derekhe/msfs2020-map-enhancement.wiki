@@ -6,19 +6,19 @@
 
 用户QQ群：756035791
 
-# For international user
+# For international users
 
 Please follow the steps below
 
-## Step 1: Purchase and fill the details
+## Step 1: Purchase and fill in the details
 
-Please use this link to pay and fill the details: https://license.aiflygo.com/app/license/newlicense-63e73894b66be413a3e09bde
+Please use this link to pay and fill in the details: https://license.aiflygo.com/app/license/newlicense-63e73894b66be413a3e09bde
 
 ## Step 2: How to use the license
 
-After you receive the *.lic through email, please download it and open the latest app.
+After you receive the *.lic file through email, please download it and open the latest app.
 
-Then please navigate to "License" tab and "Open license file", select the *.lic file you downloaded.
+Then please go to the "License" tab and click on "Open license file". Select the *.lic file you downloaded.
 
 ![image](https://user-images.githubusercontent.com/1734077/209959206-85fdc186-7b62-4a38-a473-cb207aefa169.png)
 
@@ -31,21 +31,21 @@ Then all pro version features should be enabled.
 ![image](https://user-images.githubusercontent.com/1734077/209959521-e9418c77-6a5b-45a5-90ce-613b4f478b9e.png)
 
 # FAQ
-## Request change device id
+## Request change of device id
 
-If your device id changed because of reinstall system or change hardware, please use this form to get a new license:
+If your device id changed because of reinstalling system or changing hardware, please use this form to get a new license:
 
 https://license.aiflygo.com/app/license/renew-63e74582b66be413a3e09bed
 
 ## Continue subscription
 
-Please fill the above new request form again, the process is same as you buy a new one.
+Please fill in the above new request form again. The process is the same as buying a new one.
 
 ## Ask for help
 
-If you haven't received the email beyond 48 hours, please:
+If you haven't received the email within 48 hours, please:
 
-* Check if it is in your spam email
+* Check if it is in your spam folder
 * Contact hesicong at gmail.com 
 
 # Ask for refund
