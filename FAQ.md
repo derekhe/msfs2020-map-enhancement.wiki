@@ -28,7 +28,7 @@ Please make sure this setting is ON:
 
 ![image](https://user-images.githubusercontent.com/1734077/194753018-69b88947-8f5a-4f23-800a-a7ff8a00fefc.png)
 
-And rolling cache is off:
+And rolling cache is OFF:
 
 ![image](https://user-images.githubusercontent.com/1734077/194753025-2d741eef-430f-400f-86a4-3dbd48ee9b76.png)
 
@@ -68,6 +68,10 @@ net start winnat
 # Image not load
 
 If the image is not loading, please remove your hosts file and create a new one.
+
+# Keep getting put into offline mode when using this Mod
+
+Please have a look this video and set the value to 0: https://github.com/derekhe/msfs2020-map-enhancement/issues/389#issuecomment-1536191538
 
 # Image quality issue
 
