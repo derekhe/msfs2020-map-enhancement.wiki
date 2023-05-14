@@ -1,3 +1,5 @@
+# Notice: License server is under maintaince and will be back soon. If you can't open it please wait for a while.
+
 # For Chinese user
 
 中国用户请到官方淘宝店购买，链接https://shop112360416.taobao.com/?spm=1700l.7195193.1997079397.2.382121c8H2LaGV
