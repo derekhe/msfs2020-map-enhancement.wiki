@@ -1,4 +1,4 @@
-# Notice: License server is under maintaince and will be back on 15th.
+# Notification: License server is under maintaince and will be back on 15th.
 
 # For Chinese user
 
