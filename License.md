@@ -14,7 +14,7 @@ Please follow the steps below
 
 ## Step 1: Purchase and fill in the details
 
-Please use this link to pay and fill in the details: https://appsmith.aiflygo.com/app/msfs2020-map-enhancement-licence/home-64604e00f9a0567cd9600e43?branch=master
+Please use this link to pay and fill in the details: https://appsmith.aiflygo.com/app/home-64604e00f9a0567cd9600e43
 
 ## Step 2: How to use the license
 
@@ -37,7 +37,7 @@ Then all pro version features should be enabled.
 
 If your device id changed because of reinstalling system or changing hardware, please use this form to get a new license:
 
-https://appsmith.aiflygo.com/app/msfs2020-map-enhancement-licence/refresh-license-645f90d7f9a0567cd9600e30?branch=master
+https://appsmith.aiflygo.com/app/refresh-645f90d7f9a0567cd9600e30
 
 ## Continue subscription
 
