@@ -1,5 +1,3 @@
-# Notification: License server is under maintaince and will be back on 15th.
-
 # For Chinese user
 
 中国用户请到官方淘宝店购买，链接https://shop112360416.taobao.com/?spm=1700l.7195193.1997079397.2.382121c8H2LaGV
@@ -16,7 +14,7 @@ Please follow the steps below
 
 ## Step 1: Purchase and fill in the details
 
-Please use this link to pay and fill in the details: https://license.aiflygo.com/app/license/newlicense-63e73894b66be413a3e09bde
+Please use this link to pay and fill in the details: https://appsmith.aiflygo.com/app/msfs2020-map-enhancement-licence/home-64604e00f9a0567cd9600e43?branch=master
 
 ## Step 2: How to use the license
 
@@ -39,7 +37,7 @@ Then all pro version features should be enabled.
 
 If your device id changed because of reinstalling system or changing hardware, please use this form to get a new license:
 
-https://license.aiflygo.com/app/license/renew-63e74582b66be413a3e09bed
+https://appsmith.aiflygo.com/app/msfs2020-map-enhancement-licence/refresh-license-645f90d7f9a0567cd9600e30?branch=master
 
 ## Continue subscription
 
