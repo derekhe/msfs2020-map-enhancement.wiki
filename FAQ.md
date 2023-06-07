@@ -2,7 +2,7 @@
 
 下载链接：链接:https://pan.baidu.com/s/10Qx0WFYTiQjZ15biQyRzIw?pwd=ambw 提取码:ambw 复制这段内容后打开百度网盘手机App，操作更方便哦
 
-# English user FAQ
+# English user manual
 
 # NOTE
 * Please always use the latest version. Check this page for the latest one: https://github.com/derekhe/msfs2020-map-enhancement/releases
