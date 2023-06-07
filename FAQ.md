@@ -5,42 +5,60 @@
 # English user FAQ
 
 # NOTE
-* If you are using a cracked version of MSFS, it is not supported! Only a genuine version is supported.
 * Please always use the latest version. Check this page for the latest one: https://github.com/derekhe/msfs2020-map-enhancement/releases
-* Version < 6 is not supported now
+* Version < 7.2.0 is not supported
 
-# First thing to do if you have trouble when starting the mod
+# Setup check and guide
 
-Most issues are caused by antivirus protection because this mod modifies the hosts file. Please disable your antivirus and check if any host protection feature is disabled. A restart is also necessary for some antivirus programs.
+This mod need correct setup otherwise you may experience issues. Please check the settings one by one carefully if you have trouble.
 
-Please check:
- * Upgrade to the latest version. The newest version can be found in [FlightSim](https://flightsim.to/file/19345/msfs-2020-google-map-replacement)
- * Your user account is a real "Admin" account. Please make sure you have a full Admin account.
- * Hosts modification doesn't apply correctly. It may have several reasons. Please have a look at the following hosts related section.
+* The mod MUST start before you start MSFS2020. Don't run it while your MSFS2020 is running.
 
-# Setup checks
+* Open the mod and you should in main page
+    * If server start fails, please jump to [Server start issue](#server-start-issue)
 
-The mod starts correctly and it loads 1 image. But there is no traffic when flying in the game.
+* Choose your favourite map and click "Start". Try "Bing (Latest)" for the first time.
 
-**The mod MUST start before you start MSFS2020. Don't run it while your MSFS2020 is running.**
+* It should load 1 image or 4 images (when High LOD is on). 
+    * If you see "Image server test failed", please jump to [Image server test failed](#image-server-test-failed)
+    * If you see "MS server override is not working", please jump to [MS server override is not working](#ms-server-override-is-not-working)
+    * If you need a pro license or have license issues, please jump to [Pro license](https://github.com/derekhe/msfs2020-map-enhancement/wiki/License)
 
-Please make sure this setting is ON:
+<img width="600" alt="屏幕截图 2023-06-07 220950" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/f58e8c91-3bd6-4c27-85e1-eea6df1088e1">
+
+
+* Start the Game
+
+* In the game, the data settings "BING DATA WORLD GRAPHICS" **MUST** be **ON**
 
 ![image](https://user-images.githubusercontent.com/1734077/194753018-69b88947-8f5a-4f23-800a-a7ff8a00fefc.png)
 
-And rolling cache is OFF:
+* Rolling cache is **OFF**
 
 ![image](https://user-images.githubusercontent.com/1734077/194753025-2d741eef-430f-400f-86a4-3dbd48ee9b76.png)
 
-Also, check that you are online:
+* In the main page, check that you are online
 
 ![image](https://user-images.githubusercontent.com/1734077/194753044-0de0a926-1421-4d67-af18-69f16ef2bb76.png)
 
-For Chinese systems, make sure your system's region is set to English or use Beta (UTF-8) support:
+* For Chinese systems, make sure your system's region is set to English or use Beta (UTF-8) support. Otherwise the data won't load.
 
 <img src="https://user-images.githubusercontent.com/1734077/194753103-9f985513-d948-4b52-9f03-66a27b443c40.png" width="320"/>
 
-# 443 or 42098 port is occupied
+* When playing the game, you may notice several issues
+    * [Image quality issue](#image-quality-issue)
+    * [Why the building and trees are there](#what-can-this-mod-do-and-what-cant)
+    * [Game crash](#game-crash)
+    * [The mod damaged my MSFS2020 and MSFS2020 can't load any images](#the-mod-damaged-my-msfs2020-and-msfs2020-cant-load-any-images)
+
+-------------
+# Server start issue
+
+Server won't start and it says "443 or 42098 port is occupied"
+
+## Admin permission
+
+Make sure Your user account is a real "Admin" account. Please make sure you have a full Admin account.
 
 ## Related issue:
 
@@ -65,9 +83,36 @@ net stop winnat
 net start winnat
 ```
 
-# Image not load
+# Image server test failed
 
-If the image is not loading, please remove your hosts file and create a new one.
+<img width="600" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/b4053546-9690-41f6-8b52-fc89d2715a3f">
+
+## Google maps
+
+If you were flying with Google maps without issue recently and it sudden broken, it may because Google maps blocks you because large amount of data request (especially High LOD is turned on). You can open [Google maps](https://maps.google.com) see if you can view the satellite images.
+
+If no, try these actions:
+* Use a VPN to access Google maps. I don't have any recommendations, please try different providers.
+* Wait until Google unblocks you and turn OFF High LOD next time.
+* Turn on the mod's cache to save some image loading bandwith.
+* Try to use other maps see if it works
+
+If yes, try:
+* [Fix the hosts file](#hosts-file-issues)
+* Start the mod again and try. It will create hosts file for you automatically.
+* Try to use other maps see if it works
+
+## Other maps
+
+Please try use "Bing (Latest)" for testing. If it works, then the mod is working fine. You may have trouble accessing other maps' server.
+
+
+# MS server override is not working
+
+* Disable antivirus or add this mod into whitelist
+* Delete the hosts file (`C:\windows\system32\drivers\etc\hosts`)
+* Restart the computer after you deleting the hosts file
+* Start the mod again and try. It will create hosts file for you automatically.
 
 # Keep getting put into offline mode when using this Mod
 
@@ -108,10 +153,6 @@ This is because google has photogrammetry (3d building) in these areas. I can't 
 https://www.google.com/maps/@51.146285,6.363364,322a,35y,360h,70.19t/data=!3m1!1e3
 
 <img src="https://user-images.githubusercontent.com/1734077/187675573-cc4d7ab4-0de5-4610-b9dd-9810a07490d1.png" height="300"/>
-
-## ArcGIS
-
-* Can't provide high lod because the level is limited
 
 # What can this mod do and what can't?
 

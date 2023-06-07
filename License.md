@@ -10,11 +10,18 @@
 
 # For international users
 
-Please follow the steps below
+Please follow the steps below:
+* [For new purchase](#new-purchase-or-renew-the-license)
+* [License expired and you want to continue](#new-purchase-or-renew-the-license)
+* [License invalid due to hardware changes or os reinstallation](#request-change-of-device-id)
+* [I need help](#ask-for-help)
 
-## Step 1: Purchase and fill in the details
+# New purchase or renew the license
+## Step 1: Purchase
 
 Please use this link to pay and fill in the details: https://appsmith.aiflygo.com/app/home-64604e00f9a0567cd9600e43
+
+**Please aware that after your payment, you must fill the form in order to get your license**
 
 <img width="600" alt="MSFS2020_Map_Enhancement_rJ0hGCkGuL" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/75f137c1-e8c7-4db2-8b54-cc13a648141f">
 
@@ -34,22 +41,22 @@ Then all pro version features should be enabled.
 
 ![image](https://user-images.githubusercontent.com/1734077/209959521-e9418c77-6a5b-45a5-90ce-613b4f478b9e.png)
 
-# FAQ
-## Request change of device id
+# Continue subscription
+
+Please fill in the above new request form again. The process is the same as buying a new one.
+
+# Change of device id
 
 If your device id changed because of reinstalling system or changing hardware, please use this form to get a new license:
 
 https://appsmith.aiflygo.com/app/refresh-645f90d7f9a0567cd9600e30
 
-## Continue subscription
-
-Please fill in the above new request form again. The process is the same as buying a new one.
-
 ## Ask for help
 
 If you haven't received the email within 48 hours, please:
 
-* Check if it is in your spam folder
+* Refill the information and check your email address is correct
+* Check if the email is in your spam folder
 * Contact hesicong at gmail.com 
 
 # Ask for refund
