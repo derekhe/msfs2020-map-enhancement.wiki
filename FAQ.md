@@ -47,6 +47,8 @@ This mod need correct setup otherwise you may experience issues. Please check th
 
 * When playing the game, you may notice several issues
     * [Image quality issue](#image-quality-issue)
+    * [Ground is blury](#ground-is-blury)
+    * [Color blocks on ground]()
     * [Why the building and trees are there](#what-can-this-mod-do-and-what-cant)
     * [Game crash](#game-crash)
     * [The mod damaged my MSFS2020 and MSFS2020 can't load any images](#the-mod-damaged-my-msfs2020-and-msfs2020-cant-load-any-images)
@@ -128,6 +130,8 @@ When you are facing an image quality issue, please try the following:
 * Check the map to see if the map provider has an image quality issue. This mod provides as is an image from map providers.
 * If you have <=16GB memory, it may caused by not enough memory.
 
+![image](https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/994fafe5-4716-4ca2-8323-97b068033cdf)
+
 ## All maps
 
 Because the map tiles may have different colors in different layers, MSFS2020 may first load higher layers (which is what you see in the sky).
@@ -138,7 +142,7 @@ MSFS2020 will continue to load lower layers which are more detailed and need som
 
 <img src="https://user-images.githubusercontent.com/1734077/187676460-9e25a1f0-2263-4b06-8519-256ec60d0031.png" height="300"/>
 
-To fix this, you can set your "terrain details" higher than 200. 400 is best but still can't fix this in some area.
+To fix this, **you can set your "terrain details" higher than 200**. 400 is best but still can't fix this in some area.
 
 ## Google
 * You may see google copyright (Google 20xx) on the map when flying in HighLOD mod. I can't remove this and if you don't like it, please disable the HighLOD.
@@ -153,6 +157,22 @@ This is because google has photogrammetry (3d building) in these areas. I can't 
 https://www.google.com/maps/@51.146285,6.363364,322a,35y,360h,70.19t/data=!3m1!1e3
 
 <img src="https://user-images.githubusercontent.com/1734077/187675573-cc4d7ab4-0de5-4610-b9dd-9810a07490d1.png" height="300"/>
+
+# Ground is blury
+
+![image](https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/b7bca74d-700b-47cd-b862-707343d4ba5f)
+
+Please set the network settings in mod's setting page. Change the default "Enhanced" into "Normal"
+
+![image](https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/b6c84c96-2833-4037-8c0f-dd453877cf82)
+
+# Color blocks on ground
+
+![image](https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/b6c84c96-2833-4037-8c0f-dd453877cf82)
+
+* Try not to use DX12
+* Disable the "Rolling cache" in the game
+* Clear the mod's cache
 
 # What can this mod do and what can't?
 
