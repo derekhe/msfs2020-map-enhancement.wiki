@@ -4,8 +4,8 @@
 
 # English user manual
 
-# NOTE
-* Please always use the latest version. Check this page for the latest one: https://github.com/derekhe/msfs2020-map-enhancement/releases
+This is the first time you use this mod and please read the following guide carefully otherwise you will experience problems.
+Please always use the latest version. Check this page for the latest one: https://github.com/derekhe/msfs2020-map-enhancement/releases
 
 # Setup check and guide
 
