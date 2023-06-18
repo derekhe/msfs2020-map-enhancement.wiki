@@ -13,7 +13,7 @@
 Please follow the steps below:
 * [For new purchase](#new-purchase-or-renew-the-license)
 * [License expired and you want to continue](#new-purchase-or-renew-the-license)
-* [License invalid due to hardware changes or os reinstallation](#request-change-of-device-id)
+* [License invalid due to hardware changes or os reinstallation](#change-of-device-id)
 * [I need help](#ask-for-help)
 
 # New purchase or renew the license
