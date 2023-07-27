@@ -1,5 +1,3 @@
-License server undermaintained, please wait until it is back.
-
 # For Chinese user
 
 中国用户请到官方淘宝店购买（[官方店铺：MSFS2020插件](https://shop112360416.taobao.com/?spm=1700l.7195193.1997079397.2.382121c8H2LaGV)）
