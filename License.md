@@ -17,7 +17,7 @@ Please follow the steps below:
 # New purchase or renew the license
 ## Step 1: Purchase
 
-**Please aware that after your payment, you must fill the form in order to get your license**
+# ****Please aware that after your payment, you must fill the form in order to get your license****
 
 **DON'T SEND MONEY TO HESICONG AT GMAIL.COM, THIS ACCOUNT DOESN'T HAVE PAYAPL ACCOUNT LINKED AND WILL BE REJECTED.**
 
