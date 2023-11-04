@@ -21,7 +21,7 @@ Please follow the steps below:
 
 **DON'T SEND MONEY TO HESICONG AT GMAIL.COM, THIS ACCOUNT DOESN'T HAVE PAYAPL ACCOUNT LINKED AND WILL BE REJECTED.**
 
-Please use this link to pay and fill in the details: https://appsmith.aiflygo.com/app/home-64604e00f9a0567cd9600e43
+Please use this link to pay and fill in the details: https://appsmith.key.aiflygo.com/app/home-6545b5bb2b303d11c03cdf14
 
 <img width="600" alt="MSFS2020_Map_Enhancement_rJ0hGCkGuL" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/75f137c1-e8c7-4db2-8b54-cc13a648141f">
 
@@ -49,7 +49,7 @@ Please fill in the above new request form again. The process is the same as buyi
 
 If your device id changed because of reinstalling system or changing hardware, please use this form to get a new license:
 
-https://appsmith.aiflygo.com/app/refresh-645f90d7f9a0567cd9600e30
+https://appsmith.key.aiflygo.com/app/refresh-6545b5bb2b303d11c03cdf12
 
 ## Ask for help
 
