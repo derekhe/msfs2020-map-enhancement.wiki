@@ -11,7 +11,7 @@ Please always use the latest version. Check this page for the latest one: https:
 
 This mod needs correct setup otherwise you may experience issues. Please check the settings one by one carefully if you have trouble.
 
-* The mod MUST start before you start MSFS2020. Don't run it while your MSFS2020 is running.
+* The mod MUST start BEFORE you start MSFS2020. Don't run it while your MSFS2020 is running.
 
 * Open the mod and you should in main page
     * If server start fails, please jump to [Server start issue](#server-start-issue)
@@ -24,7 +24,6 @@ This mod needs correct setup otherwise you may experience issues. Please check t
     * If you need a pro license or have license issues, please jump to [Pro license](https://github.com/derekhe/msfs2020-map-enhancement/wiki/License)
 
 <img width="600" alt="屏幕截图 2023-06-07 220950" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/f58e8c91-3bd6-4c27-85e1-eea6df1088e1">
-
 
 * Start the Game
 
