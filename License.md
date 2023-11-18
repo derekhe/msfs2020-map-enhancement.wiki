@@ -30,6 +30,7 @@ Please use this link to pay and fill in the details: https://appsmith.key.aiflyg
 After you receive the *.lic file through email, please download it and open the latest app.
 
 Then please go to the "License" tab and click on "Open license file". Select the *.lic file you downloaded.
+If you download a ".dat" file other than *.lic file, you can rename it to a.lic
 
 ![image](https://user-images.githubusercontent.com/1734077/209959206-85fdc186-7b62-4a38-a473-cb207aefa169.png)
 
