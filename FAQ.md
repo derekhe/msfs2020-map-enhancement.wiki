@@ -4,4 +4,4 @@
 
 # English user manual
 
-This is the first time you use this mod and please read the following guide carefully otherwise you will experience problems. Please read the English manual here: https://github.com/derekhe/msfs2020-map-enhancement/wiki/Manual-CN
+This is the first time you use this mod and please read the following guide carefully otherwise you will experience problems. Please read the English manual here: https://github.com/derekhe/msfs2020-map-enhancement/wiki/Manual-EN
