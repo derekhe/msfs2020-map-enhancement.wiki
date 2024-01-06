@@ -4,6 +4,7 @@
 - [3. 软件本体及更新下载](#3-软件本体及更新下载)
 - [4. 购买后怎么获得授权文件](#4-购买后怎么获得授权文件)
 - [5. 使用](#5-使用)
+- [卸载](#卸载)
 - [6. 软件功能](#6-软件功能)
   - [6.1. 建议设置](#61-建议设置)
     - [6.1.1. Start Options](#611-start-options)
@@ -102,6 +103,9 @@ GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
 <img width="867" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/81b09ff6-553e-486d-afd3-75b86241031f">
 1. 现在可以顺利的游戏了，如有问题，请跳转到[排查指南](#排查指南)
 
+# 卸载
+
+在Windows的应用程序里面卸载即可。
 
 # 6. 软件功能
 ## 6.1. 建议设置

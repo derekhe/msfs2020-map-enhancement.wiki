@@ -7,6 +7,7 @@
 - [3. Software download](#3-software-download)
 - [4. Use](#4-use)
 - [5. How to obtain a license for pro maps](#5-how-to-obtain-a-license-for-pro-maps)
+- [Uninstall](#uninstall)
 - [6. FAQ Guide](#6-faq-guide)
   - [6.1. Which map is better?](#61-which-map-is-better)
   - [6.2. What does this software replace?](#62-what-does-this-software-replace)
@@ -79,6 +80,10 @@ The software automatically downloads updates, and there is usually no need to do
 # 5. How to obtain a license for pro maps
 
 Please read this link: https://github.com/derekhe/msfs2020-map-enhancement/wiki/License
+
+# Uninstall
+
+Please goto Add or Remove Programs in Windows and uninstall it.
 
 # 6. FAQ Guide
 
