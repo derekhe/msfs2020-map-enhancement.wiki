@@ -21,26 +21,19 @@ Please follow the steps below:
 
 **DON'T SEND MONEY TO HESICONG AT GMAIL.COM, THIS ACCOUNT DOESN'T HAVE PAYAPL ACCOUNT LINKED AND WILL BE REJECTED.**
 
-Please use this link to pay and fill in the details: https://appsmith.key.aiflygo.com/app/home-6545b5bb2b303d11c03cdf14
+Please use this link to pay and fill in the details: https://k.aiflygo.com
 
 <img width="600" alt="MSFS2020_Map_Enhancement_rJ0hGCkGuL" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/75f137c1-e8c7-4db2-8b54-cc13a648141f">
 
 ## Step 2: How to use the license
 
-After you receive the *.lic file through email, please download it and open the latest app.
+After successful payment, you can input your name and email and then click "Link device"
 
-Then please go to the "License" tab and click on "Open license file". Select the *.lic file you downloaded.
-If you download a ".dat" file other than *.lic file, you can rename it to a.lic
+![image](https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/af9e7d6e-4f4e-4485-8cdd-4b6f748c80b4)
 
-![image](https://user-images.githubusercontent.com/1734077/209959206-85fdc186-7b62-4a38-a473-cb207aefa169.png)
+If everything is fine, it will show the license detail:
 
-After successfully opening the license, you will see something like this:
-
-![image](https://user-images.githubusercontent.com/1734077/209959483-a7951596-916b-486f-a737-de631a4b28c8.png)
-
-Then all pro version features should be enabled.
-
-![image](https://user-images.githubusercontent.com/1734077/209959521-e9418c77-6a5b-45a5-90ce-613b4f478b9e.png)
+<img width="518" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/d445dc2b-c733-4152-b5fe-d6c17d343938">
 
 # Continue subscription
 
@@ -48,9 +41,7 @@ Please fill in the above new request form again. The process is the same as buyi
 
 # Change of device id
 
-If your device id changed because of reinstalling system or changing hardware, please use this form to get a new license:
-
-https://appsmith.key.aiflygo.com/app/refresh-6545b5bb2b303d11c03cdf12
+If your device id changed because of reinstalling system or changing hardware, please link the device again.
 
 ## Ask for help
 
