@@ -71,21 +71,13 @@ GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
 1. 首先需要下载最新安装包
 1. 安装完成后会有桌面快捷方式：MSFS2020 Map Enhancement 
 1. 可以先试试免费的Bing Map (Latest)或者ArcGIS等地图能否正常使用，可正常使用后
-1. 请填写以下表单以获得授权（自动发货）https://appsmith.key.aiflygo.com/app/home-6545b5bb2b303d11c03cdf14
-1. 填写后请等待一会儿（通常10分钟之内），在你填写的邮箱中应该会收到授权文件。
-1. 如果没有获得授权文件请重新填一下表（有可能是你的邮箱填错了），实在不行找客服。
+1. 请填写以下表单以获得授权（自动发货）https://k.aiflygo.com
 
 # 5. 使用
-1. 在邮箱中下载您的授权文件，并存至您的电脑中。有些邮箱由于文件名的问题，会变成.bin文件。如果后缀名不是.lic，请更换为.lic即可。
 1. 确保模拟飞行没有运行，否则加载不成功。在点击MOD中的Start启动按钮前，**不能启动模拟飞行**，否则会出现不加载、花屏等问题。
 1. 设置好系统的区域，**这个特别重要、特别重要、特别重要**否则会出现不读图等问题，如下图：<br/><img src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/a4b45be2-1f1c-4792-8dd3-557083135083" width="400px"/>
 1. 打开MSFS2020 Map Enhancement软件
-1. 点击第三个按钮进入到License页面，选择Open license(打开授权文件选择)如图，并选择刚才下载的授权文件
-<img width="600" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/23883b22-d105-42a0-9a12-6bbb73d6200b" width="400px">
-
-2. 成功以后会在下面显示出您的用户名、授权邮箱等信息。<br/>
-<img width="600" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/e279d0a9-c564-4598-860e-df1e157da6f5">
-
+1. 在软件License界面中填入你在上面填写的邮箱和用户名，然后Link Device即可。成功后能够看到授权信息。
 
 1. 回到第一个界面，第一个选项框选高清地图，第二个地图是飞国外自动切换的地图。建议国外图先选**Bing Maps (Latest)**，避免各种代理问题。   <br/>
 <img width="600" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/166603be-9984-425c-9a17-186fa5dc5504" width="400px"><br/>
@@ -289,7 +281,7 @@ Version is too old请下载最新版本
 
 ## 7.19. 授权相关的网站是？
 
-https://appsmith.key.aiflygo.com/app/home-6545b5bb2b303d11c03cdf14
+https://k.aiflygo.com
 
 ## 7.20. 怎么续费？
 
