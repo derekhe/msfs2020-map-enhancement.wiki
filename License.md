@@ -19,8 +19,6 @@ Please follow the steps below:
 
 Please use this link to pay and fill in the details: https://k.aiflygo.com
 
-<img width="600" alt="MSFS2020_Map_Enhancement_rJ0hGCkGuL" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/75f137c1-e8c7-4db2-8b54-cc13a648141f">
-
 ## Step 2: How to use the license
 
 After successful payment, you can input your name and email and then click "Link device"
