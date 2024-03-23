@@ -15,6 +15,7 @@
     - [6.3.1. Admin permission](#631-admin-permission)
     - [6.3.2. Related issue:](#632-related-issue)
     - [6.3.3. Hyper-V reserved ports](#633-hyper-v-reserved-ports)
+    - [6.3.4. Troubleshooting backend server error](#634-troubleshooting-backend-server-error)
   - [6.4. Hosts file issues](#64-hosts-file-issues)
     - [6.4.1. Damaged hosts file by other programs](#641-damaged-hosts-file-by-other-programs)
     - [6.4.2. Antivirus](#642-antivirus)
@@ -136,6 +137,23 @@ Or
 net stop winnat
 net start winnat
 ```
+
+### 6.3.4. Troubleshooting backend server error
+
+1. Open the command prompt as an administrator. 2. use cd command and go to the folder where the software is located. e.g. (C:\Program Files\MSFS2020 Map Enhancement\resources\core\release)
+   1. `cd "C:\Program Files\MSFS2020 Map Enhancement\resources\core\release"`
+   2. Make sure you have double quote if you have space in the path.
+3. Make sure core.exe exists in the folder.
+   1. `dir core.exe`
+   2. If it doesn't there you may in the wrong folder.
+4. run the core.exe
+   1. type `core.exe` and enter
+   2. the core.exe should have output like and it will hang there, which means it is running correctly:
+      1. `C:\Program Files\MSFS2020 Map Enhancement\resources\core\release>core.exe
+[11:00:21 INF] App started ver=7.5.9.0 device id=49KQ3WPM8SKP5EHYVZVTT6N6TPHSWTA1H4QWX8NQY25JA3M5E6R0
+`
+   3. If it shows the error message, please take a screenshot and send it to the author.
+   4. If you want to stop the server, you can press `Ctrl+C` to stop it.
 
 ## 6.4. Hosts file issues
 
