@@ -60,7 +60,7 @@ If everything is fine, it will show the license detail:
 
 * Please check if your username and email are correct, you can check in the email sent to you.
 * A device can only be linked to one device, if you use it elsewhere, the previous authorization will be invalidated.
-* If you link machine A and use it on machine B, then machine A will be added to the blacklist and cannot use the authorization again.
+* If you link machine A and use it on machine B, then machine A will be added to the blacklist and cannot use the authorization again. It will show you "Device has been unlinked and can't link again".
 * If you need to use it on different computers, please use different usernames or different emails to purchase multiple authorizations.
 
 # 4. Continue subscription
