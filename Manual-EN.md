@@ -8,41 +8,42 @@
 - [4. Use](#4-use)
 - [5. How to obtain a license for pro maps](#5-how-to-obtain-a-license-for-pro-maps)
 - [6. Uninstall](#6-uninstall)
-- [7. FAQ Guide](#7-faq-guide)
-  - [7.1. Which map is better?](#71-which-map-is-better)
-  - [7.2. What does this software replace?](#72-what-does-this-software-replace)
-  - [7.3. Server start issue](#73-server-start-issue)
-    - [7.3.1. Admin permission](#731-admin-permission)
-    - [7.3.2. Related issue:](#732-related-issue)
-    - [7.3.3. Hyper-V reserved ports](#733-hyper-v-reserved-ports)
-    - [7.3.4. Troubleshooting backend server error](#734-troubleshooting-backend-server-error)
-  - [7.4. Hosts file issues](#74-hosts-file-issues)
-    - [7.4.1. Damaged hosts file by other programs](#741-damaged-hosts-file-by-other-programs)
-    - [7.4.2. Antivirus](#742-antivirus)
-    - [7.4.3. Read-only permission](#743-read-only-permission)
-  - [7.5. Virus report and HTTPS certificate error](#75-virus-report-and-https-certificate-error)
-  - [7.6. The map can be loaded, but it is slow to load](#76-the-map-can-be-loaded-but-it-is-slow-to-load)
-  - [7.7. Keep getting put into offline mode when using this Mod](#77-keep-getting-put-into-offline-mode-when-using-this-mod)
-  - [7.8. Google maps are not loading](#78-google-maps-are-not-loading)
-  - [7.9. The map color is inconsistent in various places.](#79-the-map-color-is-inconsistent-in-various-places)
-    - [7.9.1. Google](#791-google)
-    - [7.9.2. Other maps](#792-other-maps)
-  - [7.10. After flying high in the sky, there is a circle of different colors outside, like the kind that follows the plane.](#710-after-flying-high-in-the-sky-there-is-a-circle-of-different-colors-outside-like-the-kind-that-follows-the-plane)
-  - [7.11. The map is still the one provided by Microsoft.](#711-the-map-is-still-the-one-provided-by-microsoft)
-  - [7.12. The map is an offline map](#712-the-map-is-an-offline-map)
-  - [7.13. The game is entered normally, but the map is not loaded, and BING online maps are all open.](#713-the-game-is-entered-normally-but-the-map-is-not-loaded-and-bing-online-maps-are-all-open)
-  - [7.14. After entering the game, the application is displayed in the loading image, but the terrain in the game is very blurry and cannot be played.](#714-after-entering-the-game-the-application-is-displayed-in-the-loading-image-but-the-terrain-in-the-game-is-very-blurry-and-cannot-be-played)
-  - [7.15. After exiting and re-entering the game, the game loads very slowly and displays the default image.](#715-after-exiting-and-re-entering-the-game-the-game-loads-very-slowly-and-displays-the-default-image)
-  - [7.16. A rainbow effect appears on the map](#716-a-rainbow-effect-appears-on-the-map)
-  - [7.17. Game crashes](#717-game-crashes)
-  - [7.18. How to install the new version](#718-how-to-install-the-new-version)
-  - [7.19. Software prompts Device is blocked, License is blocked, Version is too old](#719-software-prompts-device-is-blocked-license-is-blocked-version-is-too-old)
-  - [9.20. When will the authorization become invalid?](#920-when-will-the-authorization-become-invalid)
-  - [9.21. I forgot my username and email](#921-i-forgot-my-username-and-email)
-  - [7.21. Error when Linking Device](#721-error-when-linking-device)
-  - [7.22. What are the websites related to license?](#722-what-are-the-websites-related-to-license)
-  - [7.23. How to renew?](#723-how-to-renew)
-  - [7.24. What should I do if I have other questions?](#724-what-should-i-do-if-i-have-other-questions)
+- [7. Update](#7-update)
+- [8. FAQ Guide](#8-faq-guide)
+  - [8.1. Which map is better?](#81-which-map-is-better)
+  - [8.2. What does this software replace?](#82-what-does-this-software-replace)
+  - [8.3. Server start issue](#83-server-start-issue)
+    - [8.3.1. Admin permission](#831-admin-permission)
+    - [8.3.2. Related issue:](#832-related-issue)
+    - [8.3.3. Hyper-V reserved ports](#833-hyper-v-reserved-ports)
+    - [8.3.4. Troubleshooting backend server error](#834-troubleshooting-backend-server-error)
+  - [8.4. Hosts file issues](#84-hosts-file-issues)
+    - [8.4.1. Damaged hosts file by other programs](#841-damaged-hosts-file-by-other-programs)
+    - [8.4.2. Antivirus](#842-antivirus)
+    - [8.4.3. Read-only permission](#843-read-only-permission)
+  - [8.5. Virus report and HTTPS certificate error](#85-virus-report-and-https-certificate-error)
+  - [8.6. The map can be loaded, but it is slow to load](#86-the-map-can-be-loaded-but-it-is-slow-to-load)
+  - [8.7. Keep getting put into offline mode when using this Mod](#87-keep-getting-put-into-offline-mode-when-using-this-mod)
+  - [8.8. Google maps are not loading](#88-google-maps-are-not-loading)
+  - [8.9. The map color is inconsistent in various places.](#89-the-map-color-is-inconsistent-in-various-places)
+    - [8.9.1. Google](#891-google)
+    - [8.9.2. Other maps](#892-other-maps)
+  - [8.10. After flying high in the sky, there is a circle of different colors outside, like the kind that follows the plane.](#810-after-flying-high-in-the-sky-there-is-a-circle-of-different-colors-outside-like-the-kind-that-follows-the-plane)
+  - [8.11. The map is still the one provided by Microsoft.](#811-the-map-is-still-the-one-provided-by-microsoft)
+  - [8.12. The map is an offline map](#812-the-map-is-an-offline-map)
+  - [8.13. The game is entered normally, but the map is not loaded, and BING online maps are all open.](#813-the-game-is-entered-normally-but-the-map-is-not-loaded-and-bing-online-maps-are-all-open)
+  - [8.14. After entering the game, the application is displayed in the loading image, but the terrain in the game is very blurry and cannot be played.](#814-after-entering-the-game-the-application-is-displayed-in-the-loading-image-but-the-terrain-in-the-game-is-very-blurry-and-cannot-be-played)
+  - [8.15. After exiting and re-entering the game, the game loads very slowly and displays the default image.](#815-after-exiting-and-re-entering-the-game-the-game-loads-very-slowly-and-displays-the-default-image)
+  - [8.16. A rainbow effect appears on the map](#816-a-rainbow-effect-appears-on-the-map)
+  - [8.17. Game crashes](#817-game-crashes)
+  - [8.18. How to install the new version](#818-how-to-install-the-new-version)
+  - [8.19. Software prompts Device is blocked, License is blocked, Version is too old](#819-software-prompts-device-is-blocked-license-is-blocked-version-is-too-old)
+  - [8.20. When will the authorization become invalid?](#820-when-will-the-authorization-become-invalid)
+  - [8.21. I forgot my username and email](#821-i-forgot-my-username-and-email)
+  - [8.22. Error when Linking Device](#822-error-when-linking-device)
+  - [8.23. What are the websites related to license?](#823-what-are-the-websites-related-to-license)
+  - [8.24. How to renew?](#824-how-to-renew)
+  - [8.25. What should I do if I have other questions?](#825-what-should-i-do-if-i-have-other-questions)
 
 <!-- /code_chunk_output -->
 
@@ -70,7 +71,7 @@ The software automatically downloads updates, and there is usually no need to do
 1. If everything is normal, the `Loaded value` in `Network` will gradually increase. At this time, enter the main interface of the game, and the latest map will be displayed. Loaded will continue to increase when dragging the map. If the error keeps growing, there is something wrong with the network configuration. 
 2. The bottom column of the software interface contains the currently loaded image information and whether it is High LOD (high definition). 
 `NETWORK` contains the current network status, and Loaded refers to how many pictures have been loaded. If an Error occurs, there is a problem with the network configuration. Data is how much data is used. 
-`CACHE` is the status of the cache. If it is Disabled, it means the cache is not turned on. Please refer to the following settings. Load is the number of images loaded from the cache, and Write is the number of images written to the cache. Size is the size of valid data in the cache.
+`CACHE` is the status of the cache. Please refer to the following settings. Load is the number of images loaded from the cache, and Write is the number of images written to the cache. Size is the size of valid data in the cache.
 3. After entering the game, you must do the following, otherwise the map will not be loaded, the map will be confused, or the game will even crash.
 4. Make sure you are **online** in the main interface
 <img width="890" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/d2c01c56-74fb-45dd-9675-bc112830114f">
@@ -88,13 +89,19 @@ Please read this link: https://github.com/derekhe/msfs2020-map-enhancement/wiki/
 
 Please goto Add or Remove Programs in Windows and uninstall it.
 
-# 7. FAQ Guide
+# 7. Update
 
-## 7.1. Which map is better?
+If prompted with a new version, please download the new version for installation. You can get the latest upgrade information from github release page.
+
+Overwriting the installation is sufficient, and there is no need to uninstall the old version. If prompted with `Version is too old`, please download the latest version.
+
+# 8. FAQ Guide
+
+## 8.1. Which map is better?
 
 You need to try this yourself, each map has its advantages and disadvantages.
 
-## 7.2. What does this software replace?
+## 8.2. What does this software replace?
 
 It only replaces the land, and has no effect on 3D buildings, plants, etc.
 
@@ -109,21 +116,21 @@ Can't
 * Autogenerated buildings, trees, and roads stay the same as before
 * Photogrammetry from google not included, will keep using Bing's
  
-## 7.3. Server start issue
+## 8.3. Server start issue
 
 Server won't start and it says "443 or 42098 port is occupied"
 
-### 7.3.1. Admin permission
+### 8.3.1. Admin permission
 
 Make sure Your user account is a real "Admin" account. Please make sure you have a full Admin account.
 
-### 7.3.2. Related issue:
+### 8.3.2. Related issue:
 
 OSError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions.
 
 Please watch this video to learn how to kill any software using 443 or 42098: https://www.youtube.com/watch?v=GMcptMj4jx8
 
-### 7.3.3. Hyper-V reserved ports
+### 8.3.3. Hyper-V reserved ports
 
 [Please refer to this link](https://stackoverflow.com/questions/58216537/what-is-administered-port-exclusions-in-windows-10) for more information.
 
@@ -140,7 +147,7 @@ net stop winnat
 net start winnat
 ```
 
-### 7.3.4. Troubleshooting backend server error
+### 8.3.4. Troubleshooting backend server error
 
 1. Open the command prompt as an administrator. 
 2. use cd command and go to the folder where the software is located. e.g. (C:\Program Files\MSFS2020 Map Enhancement\resources\core\release)
@@ -157,17 +164,17 @@ net start winnat
    3. If it shows the error message, please take a screenshot and send it to the author.
    4. If you want to stop the server, you can press `Ctrl+C` to stop it.
 
-## 7.4. Hosts file issues
+## 8.4. Hosts file issues
 
-### 7.4.1. Damaged hosts file by other programs
+### 8.4.1. Damaged hosts file by other programs
 
 If the hosts file is damaged by other programs, you may need to delete it and create a new one.
 
-### 7.4.2. Antivirus
+### 8.4.2. Antivirus
 
 If you have an antivirus program installed, it may be blocking the hosts file. To check this, open your antivirus program and disable it temporarily. Then, try to open the hosts file. If it opens, then your antivirus program was the problem. You can either disable it permanently or add an exception rule for the hosts file.
 
-### 7.4.3. Read-only permission
+### 8.4.3. Read-only permission
 
 If the hosts file is set to read-only, you will not be able to edit it. To change this, follow these steps:
 
@@ -178,7 +185,7 @@ If the hosts file is set to read-only, you will not be able to edit it. To chang
 5. Click OK.
 6. Click OK again.
 
-## 7.5. Virus report and HTTPS certificate error
+## 8.5. Virus report and HTTPS certificate error
 
 Some antivirus programs may report this software as a virus. This is because the software needs to modify the hosts file, install a root certificate, and run with administrator privileges. 
 
@@ -188,25 +195,25 @@ If you are still not sure, you can stop using the software. However, we believe 
 
 We hope this information is helpful. If you have any further questions, please feel free to contact us.
 
-## 7.6. The map can be loaded, but it is slow to load
+## 8.6. The map can be loaded, but it is slow to load
 
 Make sure you don't turn on HighLOD, because HighLOD will take up 4 times the amount of data and will load slower. It is recommended to turn on cache at the same time to get better loading effect.
 
-## 7.7. Keep getting put into offline mode when using this Mod
+## 8.7. Keep getting put into offline mode when using this Mod
 
 Please have a look this video and set the value to 0: https://github.com/derekhe/msfs2020-map-enhancement/issues/389#issuecomment-1536191538
 
 Set the software to `Normal` in `Network Setting` and try again.
 
-## 7.8. Google maps are not loading
+## 8.8. Google maps are not loading
 
 This is because Google has blocked the IP address of the server. Please try to use a proxy or VPN.
 
-## 7.9. The map color is inconsistent in various places.
+## 8.9. The map color is inconsistent in various places.
 
 Normally, when taking map photos, they are affected by weather, atmosphere, etc., and clouds, color casts, etc. are likely to occur. This can be solved by changing to a different map.
 
-### 7.9.1. Google
+### 8.9.1. Google
 
 You may see google copyright (Google 20xx) on the map when flying in HighLOD mod. I can't remove this and if you don't like it, please disable the HighLOD will be better.
 
@@ -221,7 +228,7 @@ https://www.google.com/maps/@51.146285,6.363364,322a,35y,360h,70.19t/data=!3m1!1
 
 <img src="https://user-images.githubusercontent.com/1734077/187675573-cc4d7ab4-0de5-4610-b9dd-9810a07490d1.png" height="300"/>
 
-### 7.9.2. Other maps
+### 8.9.2. Other maps
 
 Because the map tiles may have different colors in different layers, MSFS2020 may first load higher layers (which is what you see in the sky).
 
@@ -233,26 +240,26 @@ MSFS2020 will continue to load lower layers which are more detailed and need som
 
 To fix this, **you can set your "terrain details" higher than 200**. 400 is best but still can't fix this in some area.
 
-## 7.10. After flying high in the sky, there is a circle of different colors outside, like the kind that follows the plane.
+## 8.10. After flying high in the sky, there is a circle of different colors outside, like the kind that follows the plane.
 
 <img width="500" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/d97d93ec-3f3c-4ae3-a4ca-f7e79743e34f">
  
 Please adjust the terrain LOD, usually around 200 for better results.
 ![alt text](terrain-lod.png)
 
-## 7.11. The map is still the one provided by Microsoft.
+## 8.11. The map is still the one provided by Microsoft.
 
 Please make sure to open this software first, and then open Flight Simulator. The order cannot be reversed.
 
-## 7.12. The map is an offline map
+## 8.12. The map is an offline map
 
 Please make sure your regional settings are correct, please refer to the previous article
  
-## 7.13. The game is entered normally, but the map is not loaded, and BING online maps are all open.
+## 8.13. The game is entered normally, but the map is not loaded, and BING online maps are all open.
 
 Delete the hosts file in the system. If everything else has been checked, please try to delete the hosts file in the `C:\windows\system32\drivers\etc` folder.
  
-## 7.14. After entering the game, the application is displayed in the loading image, but the terrain in the game is very blurry and cannot be played.
+## 8.14. After entering the game, the application is displayed in the loading image, but the terrain in the game is very blurry and cannot be played.
 
   <img width="400" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/6386674b-dba9-4a57-b4dc-a9b4252adfcc">
 
@@ -260,7 +267,7 @@ This is a problem with the network loading terrain, please try setting `Network 
 
 ![image](https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/b6c84c96-2833-4037-8c0f-dd453877cf82)
  
-## 7.15. After exiting and re-entering the game, the game loads very slowly and displays the default image.
+## 8.15. After exiting and re-entering the game, the game loads very slowly and displays the default image.
 
 Enter MSFS2020 Map Enhancement once and exit again.
 If that doesn't work, delete these lines in: C:\Windows\System32\drivers\etc\hosts file
@@ -274,7 +281,7 @@ If that doesn't work, delete these lines in: C:\Windows\System32\drivers\etc\hos
 ```
 Then restart the computer
 
-## 7.16. A rainbow effect appears on the map
+## 8.16. A rainbow effect appears on the map
 
   <img width="400" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/4a0ca4f7-be13-4ca6-b64d-991398743797">
 
@@ -282,7 +289,7 @@ Then restart the computer
 * Turn off the Rolling Cache in the game
 * Clear the cache in the application
 
-## 7.17. Game crashes
+## 8.17. Game crashes
 
 99.99% of game crashes have nothing to do with this plug-in, please check:
 * If the game software itself has just been updated, it may be caused by Microsoft's own bug.
@@ -294,39 +301,39 @@ Then restart the computer
 * If the memory is 16G, is it possible that there is insufficient memory? This patch takes up about 500M of memory and does not consume much memory.
 * Check your locale, it must be set correctly (see above)
 
-## 7.18. How to install the new version
+## 8.18. How to install the new version
 Usually an overlay installation is sufficient. If the overlay installation does not work, please uninstall it and try again.
 
-## 7.19. Software prompts Device is blocked, License is blocked, Version is too old
+## 8.19. Software prompts Device is blocked, License is blocked, Version is too old
 
 Device is blocked and License is blocked are usually caused by incorrect payment information. Please contact the author to resolve it.
 
 Version is too old please download the latest version
 
-## 9.20. When will the authorization become invalid?
+## 8.20. When will the authorization become invalid?
 
 * If the time has exceeded, you can repurchase it when it's due.
 * Changing the CPU hard disk, reinstalling the system, etc. may cause the authorization to become invalid, please rebind directly on the authorization page.
 
-## 9.21. I forgot my username and email
+## 8.21. I forgot my username and email
 
 Please check the email sent to you before, the title is Your MSFS2020 Map Enhancement License or Your XP Map Enhancement License. If you really can't find it, you can contact the author to solve it.
 
-## 7.21. Error when Linking Device
+## 8.22. Error when Linking Device
 
 * Please check if your username and email are correct, you can check in the email sent to you.
 * A device can only be linked to one device, if you use it elsewhere, the previous authorization will be invalidated.
 * If you link machine A and use it on machine B, then machine A will be added to the blacklist and cannot use the authorization again.
 * If you need to use it on different computers, please use different usernames or different emails to purchase multiple authorizations.
 
-## 7.22. What are the websites related to license?
+## 8.23. What are the websites related to license?
 
 https://k.aiflygo.com
 
-## 7.23. How to renew?
+## 8.24. How to renew?
 
 Please purchase a one and request a new license on the website.
 
-## 7.24. What should I do if I have other questions?
+## 8.25. What should I do if I have other questions?
 
 Please submit issues in https://github.com/derekhe/msfs2020-map-enhancement/issues
