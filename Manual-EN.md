@@ -163,6 +163,9 @@ net start winnat
 `
    3. If it shows the error message, please take a screenshot and send it to the author.
    4. If you want to stop the server, you can press `Ctrl+C` to stop it.
+5. If you see .net related error, please try install the runtime
+* https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-8.0.4-windows-x64-installer
+* https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-8.0.4-windows-x64-installer
 
 ## 8.4. Hosts file issues
 
