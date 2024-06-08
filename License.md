@@ -55,6 +55,7 @@ If everything is fine, it will show the license detail:
 
 * If the time has expired, you can purchase it again.
 * Replacing the CPU hard disk, reinstalling the system, etc. may cause the license to be invalid. Please contact me and it can be replaced once for free within the validity period.
+* Invalid license is found
 
 ## 3.4. Error when Linking Device
 
@@ -62,6 +63,7 @@ If everything is fine, it will show the license detail:
 * A device can only be linked to one device, if you use it elsewhere, the previous authorization will be invalidated.
 * If you link machine A and use it on machine B, then machine A will be added to the blacklist and cannot use the authorization again. It will show you "Device has been unlinked and can't link again".
 * If you need to use it on different computers, please use different usernames or different emails to purchase multiple authorizations.
+* If you have 500 in error message, it indicates the network is not stable, please try again later.
 
 # 4. Continue subscription
 
@@ -75,7 +77,6 @@ If your device id changed because of reinstalling system or changing hardware, p
 
 If you haven't received the email within 48 hours, please:
 
-* Refill the information and check your email address is correct
 * Check if the email is in your spam folder
 * Contact hesicong at gmail.com 
 

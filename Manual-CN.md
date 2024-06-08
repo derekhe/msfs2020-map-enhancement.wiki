@@ -108,7 +108,7 @@ GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
 <img width="890" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/d2c01c56-74fb-45dd-9675-bc112830114f">
    2. 请确保游戏中你的DATA（数据）选项中，BING在线地图是【打开】的状态
 <img width="867" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/ed01a4d3-e041-49e3-8f21-4a370b801731">
-   3. 确保Rolling cache为【OFF（关闭））】状态，不然会出现花屏等状况。如果真的要用的话，请清理一次
+   3. Rolling cache可以开启，可以加速游戏载入。如果你开了Rolling Cache并且需要切换地图，请尝试清理缓存。如果出现其他地图相关的问题，请首先尝试清理缓存。
 <img width="867" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/81b09ff6-553e-486d-afd3-75b86241031f">
 9. 现在可以顺利的游戏了，如有问题，请跳转到[排查指南](#排查指南)
 
@@ -148,6 +148,8 @@ Game Store，根据你的版本选择
 只有在飞行的时候才加载高清图像，在游戏载入界面的时候不加载，这样可以加速游戏进入速度。建议开启
 
 ### 8.1.3. Cache options
+
+Enable Cache: 开启缓存。打开缓存可以加速游戏载入速度，减少网络流量。如果没有频繁切换地图的需求，还可以优先打开游戏内的Rolling Cache，效果更好。
 
 Path：路径设置。默认是你安装目录下面。点击Choose cache file设置到一个盘中。
 

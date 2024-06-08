@@ -3,8 +3,8 @@
 <!-- code_chunk_output -->
 
 - [1. Chinese user manual](#1-chinese-user-manual)
-- [2. What is the replacement for Microsoft Flight Simulator HD map?](#2-what-is-the-replacement-for-microsoft-flight-simulator-hd-map)
-- [3. Software download](#3-software-download)
+- [2. What is MSFS2020 Map Enhancement?](#2-what-is-msfs2020-map-enhancement)
+- [3. Software download and update](#3-software-download-and-update)
 - [4. Use](#4-use)
 - [5. How to obtain a license for pro maps](#5-how-to-obtain-a-license-for-pro-maps)
 - [6. Uninstall](#6-uninstall)
@@ -25,7 +25,7 @@
   - [8.6. Virus report and HTTPS certificate error](#86-virus-report-and-https-certificate-error)
   - [8.7. The map can be loaded, but it is slow to load](#87-the-map-can-be-loaded-but-it-is-slow-to-load)
   - [8.8. Keep getting put into offline mode when using this Mod](#88-keep-getting-put-into-offline-mode-when-using-this-mod)
-  - [8.9. Google maps are not loading](#89-google-maps-are-not-loading)
+  - [8.9. Google maps is not loading](#89-google-maps-is-not-loading)
   - [8.10. The map color is inconsistent in various places.](#810-the-map-color-is-inconsistent-in-various-places)
     - [8.10.1. Google](#8101-google)
     - [8.10.2. Other maps](#8102-other-maps)
@@ -53,17 +53,19 @@
 
 中文说明书下载链接:https://pan.baidu.com/s/10Qx0WFYTiQjZ15biQyRzIw?pwd=ambw 提取码:ambw 复制这段内容后打开百度网盘手机App，操作更方便哦
 
-# 2. What is the replacement for Microsoft Flight Simulator HD map?
+# 2. What is MSFS2020 Map Enhancement?
 
 MSFS2020 Map Enhancement replaces the scenery in MSFS2020 with high-definition map scenery to achieve a more realistic flight experience in MSFS2020. Customized maps require the professional version of MSFS2020 Map Enhancement to be used, and other free data sources can be used normally.
 
 *Note: All maps are shared by netizens. **The copyright of the maps belongs to the map manufacturers**. Only the configuration files of netizens are integrated for ease of use. Please abide by laws and regulations when using the map. It is only for entertainment use. It is prohibited to be used for other illegal purposes. If there is any infringement, please contact us.*
 
-# 3. Software download
+# 3. Software download and update
 
 GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
 
-The software automatically downloads updates, and there is usually no need to download updates manually.
+* The software automatically downloads updates, and there is usually no need to download updates manually.
+* New versions will be released on GitHub, and you can download the latest version from the link above.
+* You can install the new version directly without uninstalling the old version.
 
 # 4. Use
 
@@ -78,7 +80,7 @@ The software automatically downloads updates, and there is usually no need to do
 <img width="890" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/d2c01c56-74fb-45dd-9675-bc112830114f">
 1. Please make sure that `BING online map` is `turned on` in your `DATA` option in the game.
 <img width="867" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/ed01a4d3-e041-49e3-8f21-4a370b801731">
-1. Make sure that the `Rolling cache` is in the `OFF` state, otherwise problems such as screen blur will occur. If you really need to use it, please clean it up once
+1. The `Rolling cache` can be turned on. If you have image quality problems, you can turn it off or clear the cache.
 <img width="867" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/81b09ff6-553e-486d-afd3-75b86241031f">
 1. Now you can play the game smoothly. If you have any problems, please jump to FAQ Guide
 
@@ -89,6 +91,19 @@ Please read this link: https://github.com/derekhe/msfs2020-map-enhancement/wiki/
 # 6. Uninstall
 
 Please goto Add or Remove Programs in Windows and uninstall it.
+
+If you experience any problems after uninstalling, please delete the following files and folders manually:
+* `C:\Users\{username}\AppData\Roaming\MSFS2020 Map Enhancement`
+
+Remove the following lines in the hosts file located in `C:\Windows\System32\drivers\etc` folder
+```shell
+127.0.0.1 t0.ssl.ak.tiles.virtualearth.net
+127.0.0.1 t1.ssl.ak.tiles.virtualearth.net
+127.0.0.1 t2.ssl.ak.tiles.virtualearth.net
+127.0.0.1 t3.ssl.ak.tiles.virtualearth.net
+127.0.0.1 kh.ssl.ak.tiles.virtualearth.net
+127.0.0.1 khstorelive.azureedge.net
+```
 
 # 7. Update
 
@@ -104,8 +119,6 @@ You need to try this yourself, each map has its advantages and disadvantages.
 
 ## 8.2. Display Cache-related Issues
 
-Starting from version 7.5.15, the cache cannot be turned off. If you are upgrading from an older version, please set the cache path and size.
-
 Common solutions:
 * Ensure your cache path is correct and has enough space
 * Clear the cache in the cache settings
@@ -113,7 +126,7 @@ Common solutions:
 
 ## 8.3. What does this software replace?
 
-It only replaces the land, and has no effect on 3D buildings, plants, etc.
+It only replaces the surface of the ground, and has no effect on any 3D buildings, plants, etc.
 
 Can:
 
@@ -121,7 +134,7 @@ Can:
 * Somewhere Bing satellite image not covered (which display as autogenerated image) can be replaced with other satellite image providers
 * Remove Microsoft's color correction, which brings the natural color back
 
-Can't
+Can't:
 
 * Autogenerated buildings, trees, and roads stay the same as before
 * Photogrammetry from google not included, will keep using Bing's
@@ -218,9 +231,10 @@ Please have a look this video and set the value to 0: https://github.com/derekhe
 
 Set the software to `Normal` in `Network Setting` and try again.
 
-## 8.9. Google maps are not loading
+## 8.9. Google maps is not loading
 
-This is because Google has blocked the IP address of the server. Please try to use a proxy or VPN.
+This is because Google has blocked your IP address. You can switch to another Google map server.
+If it still doesn't work, you can try using a VPN.
 
 ## 8.10. The map color is inconsistent in various places.
 
@@ -315,6 +329,7 @@ Then restart the computer
 * Check your locale, it must be set correctly (see above)
 
 ## 8.19. How to install the new version
+
 Usually an overlay installation is sufficient. If the overlay installation does not work, please uninstall it and try again.
 
 ## 8.20. Software prompts Device is blocked, License is blocked, Version is too old
