@@ -65,6 +65,18 @@ If everything is fine, it will show the license detail:
 * If you need to use it on different computers, please use different usernames or different emails to purchase multiple authorizations.
 * If you have 500 in error message, it indicates the network is not stable, please try again later.
 
+## 3.5. Can I unlink my device?
+
+No, you can't unlink your device, one license is linked to one computer. If you need to use it on different computers, please use different usernames for differnt computers.
+
+## 3.6. Can I use my license on multiple devices?
+
+No, you can't use the license on multiple devices. If you need to use it on different computers, please use different usernames for differnt computers.
+
+## 3.7. I changed my computer, how to use the license on the new computer?
+
+You can directly link the new computer with the license. The old computer deviceid will add to the blacklist and can't use the license on that computer again.
+
 # 4. Continue subscription
 
 Please fill in the above new request form again. The process is the same as buying a new one.
