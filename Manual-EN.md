@@ -2,10 +2,9 @@
 
 <!-- code_chunk_output -->
 
-- [1. Chinese user manual](#1-chinese-user-manual)
 - [2. What is MSFS2020 Map Enhancement?](#2-what-is-msfs2020-map-enhancement)
 - [3. Software download and update](#3-software-download-and-update)
-- [4. Use](#4-use)
+- [4. Usage](#4-usage)
 - [5. How to obtain a license for pro maps](#5-how-to-obtain-a-license-for-pro-maps)
 - [6. Uninstall](#6-uninstall)
 - [7. Update](#7-update)
@@ -17,7 +16,6 @@
     - [8.4.1. Admin permission](#841-admin-permission)
     - [8.4.2. Related issue:](#842-related-issue)
     - [8.4.3. Hyper-V reserved ports](#843-hyper-v-reserved-ports)
-    - [8.4.4. Troubleshooting backend server error](#844-troubleshooting-backend-server-error)
   - [8.5. Hosts file issues](#85-hosts-file-issues)
     - [8.5.1. Damaged hosts file by other programs](#851-damaged-hosts-file-by-other-programs)
     - [8.5.2. Antivirus](#852-antivirus)
@@ -29,9 +27,9 @@
   - [8.10. The map color is inconsistent in various places.](#810-the-map-color-is-inconsistent-in-various-places)
     - [8.10.1. Google](#8101-google)
     - [8.10.2. Other maps](#8102-other-maps)
-  - [8.11. After flying high in the sky, there is a circle of different colors outside, like the kind that follows the plane.](#811-after-flying-high-in-the-sky-there-is-a-circle-of-different-colors-outside-like-the-kind-that-follows-the-plane)
-  - [8.12. The map is still the one provided by Microsoft.](#812-the-map-is-still-the-one-provided-by-microsoft)
-  - [8.13. The map is an offline map](#813-the-map-is-an-offline-map)
+  - [8.11. After flying high in the sky, there is a circle of different colors outside follows the plane.](#811-after-flying-high-in-the-sky-there-is-a-circle-of-different-colors-outside-follows-the-plane)
+  - [8.12. The map is the original one provided by Microsoft.](#812-the-map-is-the-original-one-provided-by-microsoft)
+  - [8.13. The map becomes offline map](#813-the-map-becomes-offline-map)
   - [8.14. The game is entered normally, but the map is not loaded, and BING online maps are all open.](#814-the-game-is-entered-normally-but-the-map-is-not-loaded-and-bing-online-maps-are-all-open)
   - [8.15. After entering the game, the application is displayed in the loading image, but the terrain in the game is very blurry and cannot be played.](#815-after-entering-the-game-the-application-is-displayed-in-the-loading-image-but-the-terrain-in-the-game-is-very-blurry-and-cannot-be-played)
   - [8.16. After exiting and re-entering the game, the game loads very slowly and displays the default image.](#816-after-exiting-and-re-entering-the-game-the-game-loads-very-slowly-and-displays-the-default-image)
@@ -39,7 +37,7 @@
   - [8.18. Game crashes](#818-game-crashes)
   - [8.19. How to install the new version](#819-how-to-install-the-new-version)
   - [8.20. Software prompts Device is blocked, License is blocked, Version is too old](#820-software-prompts-device-is-blocked-license-is-blocked-version-is-too-old)
-  - [8.21. When will the authorization become invalid?](#821-when-will-the-authorization-become-invalid)
+  - [8.21. When will the license become invalid?](#821-when-will-the-license-become-invalid)
   - [8.22. I forgot my username and email](#822-i-forgot-my-username-and-email)
   - [8.23. Error when Linking Device](#823-error-when-linking-device)
   - [8.24. What are the websites related to license?](#824-what-are-the-websites-related-to-license)
@@ -48,10 +46,6 @@
 
 <!-- /code_chunk_output -->
 
-
-# 1. Chinese user manual
-
-中文说明书下载链接:https://pan.baidu.com/s/10Qx0WFYTiQjZ15biQyRzIw?pwd=ambw 提取码:ambw 复制这段内容后打开百度网盘手机App，操作更方便哦
 
 # 2. What is MSFS2020 Map Enhancement?
 
@@ -67,16 +61,15 @@ GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
 * New versions will be released on GitHub, and you can download the latest version from the link above.
 * You can install the new version directly without uninstalling the old version.
 
-# 4. Use
+# 4. Usage
 
 1. Make sure the flight simulator is **NOT** running, otherwise the loading will not be successful. Before clicking the Start button in the MOD, flight simulation cannot be started, otherwise problems such as non-loading and blurry screen will occur.
 1. Open the MSFS2020 Map Enhancement software and choose your favourite map. If you don't know which one to choose, you can choose `Bing Map (Latest)` or `ArcGIS`. 
 1. If everything is normal, the `Loaded value` in `Network` will gradually increase. At this time, enter the main interface of the game, and the latest map will be displayed. Loaded will continue to increase when dragging the map. If the error keeps growing, there is something wrong with the network configuration. 
 2. The bottom column of the software interface contains the currently loaded image information and whether it is High LOD (high definition). 
-`NETWORK` contains the current network status, and Loaded refers to how many pictures have been loaded. If an Error occurs, there is a problem with the network configuration. Data is how much data is used. 
-`CACHE` is the status of the cache. Please refer to the following settings. Load is the number of images loaded from the cache, and Write is the number of images written to the cache. Size is the size of valid data in the cache.
-3. After entering the game, you must do the following, otherwise the map will not be loaded, the map will be confused, or the game will even crash.
-4. Make sure you are **online** in the main interface
+`NETWORK` contains the current network status, and Loaded refers to how many pictures have been loaded. If an Error occurs, there is a problem with the network configuration.
+1. After entering the game, you must do the following, otherwise the map will not be loaded, the map will be confused, or the game will even crash.
+2. Make sure you are **online** in the main interface
 <img width="890" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/d2c01c56-74fb-45dd-9675-bc112830114f">
 1. Please make sure that `BING online map` is `turned on` in your `DATA` option in the game.
 <img width="867" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/ed01a4d3-e041-49e3-8f21-4a370b801731">
@@ -170,25 +163,6 @@ net stop winnat
 net start winnat
 ```
 
-### 8.4.4. Troubleshooting backend server error
-
-1. Open the command prompt as an administrator. 
-2. use cd command and go to the folder where the software is located. e.g. (C:\Program Files\MSFS2020 Map Enhancement\resources\core\release)
-   1. `cd "C:\Program Files\MSFS2020 Map Enhancement\resources\core\release"`
-   2. Make sure you have double quote if you have space in the path.
-3. Make sure core.exe exists in the folder.
-   1. `dir core.exe`
-   2. If it doesn't there you may in the wrong folder.
-4. run the core.exe
-   1. type `core.exe` and enter
-   2. the core.exe should have output like and it will hang there, which means it is running correctly:
-      `[11:00:21 INF] App started ver=7.5.9.0 device id=49KQ3WPM8SKP5EHYVZVTT6N6TPHSWTA1H4QWX8NQY25JA3M5E6R0
-`
-   3. If it shows the error message, please take a screenshot and send it to the author.
-   4. If you want to stop the server, you can press `Ctrl+C` to stop it.
-5. If you see .net related error, please try install the runtime
-* https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-8.0.4-windows-x64-installer
-* https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-8.0.4-windows-x64-installer
 
 ## 8.5. Hosts file issues
 
@@ -267,18 +241,18 @@ MSFS2020 will continue to load lower layers which are more detailed and need som
 
 To fix this, **you can set your "terrain details" higher than 200**. 400 is best but still can't fix this in some area.
 
-## 8.11. After flying high in the sky, there is a circle of different colors outside, like the kind that follows the plane.
+## 8.11. After flying high in the sky, there is a circle of different colors outside follows the plane.
 
 <img width="500" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/d97d93ec-3f3c-4ae3-a4ca-f7e79743e34f">
  
 Please adjust the terrain LOD, usually around 200 for better results.
 ![alt text](terrain-lod.png)
 
-## 8.12. The map is still the one provided by Microsoft.
+## 8.12. The map is the original one provided by Microsoft.
 
 Please make sure to open this software first, and then open Flight Simulator. The order cannot be reversed.
 
-## 8.13. The map is an offline map
+## 8.13. The map becomes offline map
 
 Please make sure your regional settings are correct, please refer to the previous article
  
@@ -291,8 +265,6 @@ Delete the hosts file in the system. If everything else has been checked, please
   <img width="400" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/6386674b-dba9-4a57-b4dc-a9b4252adfcc">
 
 This is a problem with the network loading terrain, please try setting `Network Setting` to `Normal`
-
-![image](https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/b6c84c96-2833-4037-8c0f-dd453877cf82)
  
 ## 8.16. After exiting and re-entering the game, the game loads very slowly and displays the default image.
 
@@ -338,9 +310,9 @@ Device is blocked and License is blocked are usually caused by incorrect payment
 
 Version is too old please download the latest version
 
-## 8.21. When will the authorization become invalid?
+## 8.21. When will the license become invalid?
 
-* If the time has exceeded, you can repurchase it when it's due.
+* The license is expired, please buy a new one.
 * Changing the CPU hard disk, reinstalling the system, etc. may cause the authorization to become invalid, please rebind directly on the authorization page.
 
 ## 8.22. I forgot my username and email
