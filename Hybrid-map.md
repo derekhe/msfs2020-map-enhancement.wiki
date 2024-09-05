@@ -8,6 +8,7 @@ Use draw polygon to define the area you want to use. Add a property "map" and se
 
 The map names are listed here, please use the listed sources otherwise it won't work:
 
+v7 version
 * google_maps_server_1
 * google_maps_server_2
 * apple_map
@@ -18,5 +19,16 @@ The map names are listed here, please use the listed sources otherwise it won't 
 * bing_maps
 * arcgis
 * mapbox_free
+
+v8 version
+* AppleMap
+* ArcGIS
+* BingMaps
+* ChinaHD2021
+* ChinaHD2022
+* GoogleMapsServer1
+* GoogleMapsServer2
+* GoogleMapsServerFree
+* MapboxPro
 
 Save the region and override the `hybrid-map.json` file inside the installation folder. Restart the app and test in MSFS2020's world map see if it works.
