@@ -2,9 +2,10 @@
 
 <!-- code_chunk_output -->
 
-- [2. What is MSFS2020 Map Enhancement?](#2-what-is-msfs2020-map-enhancement)
+- [2. What is MSFS Map Enhancement?](#2-what-is-msfs-map-enhancement)
 - [3. Software download and update](#3-software-download-and-update)
 - [4. Usage](#4-usage)
+- [5. Known issues for MSFS2024](#5-known-issues-for-msfs2024)
 - [5. How to obtain a license for pro maps](#5-how-to-obtain-a-license-for-pro-maps)
 - [6. Uninstall](#6-uninstall)
 - [7. Update](#7-update)
@@ -47,9 +48,9 @@
 <!-- /code_chunk_output -->
 
 
-# 2. What is MSFS2020 Map Enhancement?
+# 2. What is MSFS Map Enhancement?
 
-MSFS2020 Map Enhancement replaces the scenery in MSFS2020 with high-definition map scenery to achieve a more realistic flight experience in MSFS2020. Customized maps require the professional version of MSFS2020 Map Enhancement to be used, and other free data sources can be used normally.
+MSFS Map Enhancement replaces the scenery in MSFS with high-definition map scenery to achieve a more realistic flight experience in MSFS2020/2024. Customized maps require the professional version of MSFS Map Enhancement to be used, and other free data sources can be used normally.
 
 *Note: All maps are shared by netizens. **The copyright of the maps belongs to the map manufacturers**. Only the configuration files of netizens are integrated for ease of use. Please abide by laws and regulations when using the map. It is only for entertainment use. It is prohibited to be used for other illegal purposes. If there is any infringement, please contact us.*
 
@@ -64,7 +65,7 @@ GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
 # 4. Usage
 
 1. Make sure the flight simulator is **NOT** running, otherwise the loading will not be successful. Before clicking the Start button in the MOD, flight simulation cannot be started, otherwise problems such as non-loading and blurry screen will occur.
-1. Open the MSFS2020 Map Enhancement software and choose your favourite map. If you don't know which one to choose, you can choose `Bing Map (Latest)` or `ArcGIS`. 
+1. Open the MSFS Map Enhancement software and choose your favourite map. If you don't know which one to choose, you can choose `Bing Map (Latest)` or `ArcGIS`. 
 1. If everything is normal, the `Loaded value` in `Network` will gradually increase. At this time, enter the main interface of the game, and the latest map will be displayed. Loaded will continue to increase when dragging the map. If the error keeps growing, there is something wrong with the network configuration. 
 2. The bottom column of the software interface contains the currently loaded image information and whether it is High LOD (high definition). 
 `NETWORK` contains the current network status, and Loaded refers to how many pictures have been loaded. If an Error occurs, there is a problem with the network configuration.
@@ -72,10 +73,31 @@ GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
 2. Make sure you are **online** in the main interface
 <img width="890" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/d2c01c56-74fb-45dd-9675-bc112830114f">
 1. Please make sure that `BING online map` is `turned on` in your `DATA` option in the game.
-<img width="867" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/ed01a4d3-e041-49e3-8f21-4a370b801731">
-1. The `Rolling cache` can be turned on. If you have image quality problems, you can turn it off or clear the cache.
-<img width="867" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/81b09ff6-553e-486d-afd3-75b86241031f">
+<img width="800" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/ed01a4d3-e041-49e3-8f21-4a370b801731">
+
+1. Rolling cache setup
+   1. For **MSFS2020**: The `Rolling cache` can be turned on. If you have image quality problems, you can turn it off or clear the cache.
+   <img width="800" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/81b09ff6-553e-486d-afd3-75b86241031f">
+   1. For **MSFS2024**, there is no option to turn off or clear the rolling cache, please turn on the "Delete rolling cache when start" option
+   <img width="800" src="https://github.com/user-attachments/assets/cfffaef6-4435-4952-bec7-be56e0610fd9">
+
 1. Now you can play the game smoothly. If you have any problems, please jump to FAQ Guide
+
+# 5. Known issues for MSFS2024
+
+The following issues are caused by the game's rolling cache. MSFS2024 doesn't have an option to clear or disable the rolling cache, so if you play with the original maps and then start using this mod, the old data will mix with other satellite images.
+
+For the same reason, if you switch maps during the flight, you will see the same result.
+
+<img width="800" src="https://github.com/user-attachments/assets/cbca1dee-d884-459d-b407-e6b1f9cdca5e"/>
+<img width="800" src="https://github.com/user-attachments/assets/4f6816a3-295d-43f0-8cf8-cf6db85335cf"/>
+<img width="800" src="https://github.com/user-attachments/assets/baacbe03-1901-4933-918b-9689d9c5b0a6"/>
+
+If the high LOD option is turned on and the rolling cache has MSFS original data, because high LOD has 512*512 resolution, and the original data is 256*256 resolution, it will cause artifacts like this:
+
+<img width="800" src="https://github.com/user-attachments/assets/f4bf28a4-22bf-4832-83cf-42e810a03aa4"/>
+
+To solve this problem, "Delete rolling cache when start" MUST be turned on to delete the rolling cache before the game starts.
 
 # 5. How to obtain a license for pro maps
 
@@ -86,7 +108,7 @@ Please read this link: https://github.com/derekhe/msfs2020-map-enhancement/wiki/
 Please goto Add or Remove Programs in Windows and uninstall it.
 
 If you experience any problems after uninstalling, please delete the following files and folders manually:
-* `C:\Users\{username}\AppData\Roaming\MSFS2020 Map Enhancement`
+* `C:\Users\{username}\AppData\Roaming\MSFS Map Enhancement`
 
 Remove the following lines in the hosts file located in `C:\Windows\System32\drivers\etc` folder
 ```shell
@@ -268,7 +290,7 @@ This is a problem with the network loading terrain, please try setting `Network 
  
 ## 8.16. After exiting and re-entering the game, the game loads very slowly and displays the default image.
 
-Enter MSFS2020 Map Enhancement once and exit again.
+Enter MSFS Map Enhancement once and exit again.
 If that doesn't work, delete these lines in: C:\Windows\System32\drivers\etc\hosts file
 ```
 127.0.0.1 t0.ssl.ak.tiles.virtualearth.net
@@ -317,7 +339,7 @@ Version is too old please download the latest version
 
 ## 8.22. I forgot my username and email
 
-Please check the email sent to you before, the title is Your MSFS2020 Map Enhancement License or Your XP Map Enhancement License. If you really can't find it, you can contact the author to solve it.
+Please check the email sent to you before, the title is Your MSFS Map Enhancement License or Your XP Map Enhancement License. If you really can't find it, you can contact the author to solve it.
 
 ## 8.23. Error when Linking Device
 

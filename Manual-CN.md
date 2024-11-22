@@ -4,6 +4,7 @@
 - [2. 购买许可证](#2-购买许可证)
 - [3. 软件本体及更新下载](#3-软件本体及更新下载)
 - [4. 使用](#4-使用)
+- [5. MSFS2024已知问题](#5-msfs2024已知问题)
 - [5. 卸载](#5-卸载)
 - [6. 升级](#6-升级)
 - [7. 建议设置](#7-建议设置)
@@ -42,7 +43,7 @@
 
 # 1. 微软模拟飞行高清地图替换是什么
 
-MSFS Map Enhancement是用高清地图地景替换MSFS2020中的地景，从而实现MSFS2020更真实的飞行体验。Pro地图需要MSFS2020 Map
+MSFS Map Enhancement是用高清地图地景替换MSFS2020/MSFS2024中的地景，从而实现MSFS更真实的飞行体验。Pro地图需要MSFS Map
 Enhancement专业版才能使用，同时其他免费数据源任可正常使用。
 
 【注】所有地图来源于网友分享，**地图版权归地图厂商所有**
@@ -85,13 +86,33 @@ GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
 
 6. 如果一切正常，“已加载”会变为1或者4，这时候进入游戏主界面，地图会呈现最新地图，拖动地图的时候“已加载”会不断增长。最新版中，当“加载错误”小于1000的时候不会显示，如果出现“加载错误”并在不断增长，说明网络配置有问题。<br/><img alt="image" src="https://github.com/user-attachments/assets/23166341-68cf-4097-8247-e53121bda7aa" width="400px">
 8. 进入游戏后【必须】如下设置，否则将会**出现地图没有加载，或者地图混乱、甚至游戏崩溃等场景**。
-   1. 主界面中确保你是【在线状态】<br/>
+   1. 主界面中确保你是【在线状态】。<br/>
 <img width="890" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/d2c01c56-74fb-45dd-9675-bc112830114f">
    2. 请确保游戏中你的DATA（数据）选项中，BING在线地图是【打开】的状态
 <img width="867" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/ed01a4d3-e041-49e3-8f21-4a370b801731">
-   3. Rolling cache可以开启，可以加速游戏载入。如果你开了Rolling Cache并且需要切换地图，请尝试清理缓存。如果出现其他地图相关的问题，请首先尝试清理缓存。
+   3. Rolling cache(滚动缓存）
+      1. MSFS2020可以开启，可以加速游戏载入。如果你开了Rolling Cache并且需要切换地图，请尝试清理缓存。如果出现其他地图相关的问题，请首先尝试清理缓存。
 <img width="867" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/81b09ff6-553e-486d-afd3-75b86241031f">
+      1. MSFS2024无法关闭及清理滚动缓存，必须要打开“开始MOD后自动删除滚动缓存”选项：
+![image](https://github.com/user-attachments/assets/a6c8ed92-3787-4350-8b40-8fd41a602d0e)
+
 9. 现在可以顺利的游戏了，如有问题，请跳转到[排查指南](#排查指南)
+
+# 5. MSFS2024已知问题
+
+以下问题是由游戏的滚动缓存造成的。MSFS2024没有清理或禁用滚动缓存的选项，所以如果您先使用原始地图玩游戏，然后再使用这个MOD，旧的数据会与其他卫星图像混合在一起。
+
+同样的原因，如果您在飞行过程中切换地图，也会看到相同的结果。
+
+<img width="800" src="https://github.com/user-attachments/assets/cbca1dee-d884-459d-b407-e6b1f9cdca5e"/>
+<img width="800" src="https://github.com/user-attachments/assets/4f6816a3-295d-43f0-8cf8-cf6db85335cf"/>
+<img width="800" src="https://github.com/user-attachments/assets/baacbe03-1901-4933-918b-9689d9c5b0a6"/>
+
+如果开启了高LOD选项，并且滚动缓存中存有MSFS原始数据，由于高LOD的分辨率为512 * 512，而原始数据的分辨率为256 * 256，这将导致如下图所示的画面失真：
+
+<img width="800" src="https://github.com/user-attachments/assets/f4bf28a4-22bf-4832-83cf-42e810a03aa4"/>
+
+要解决这个问题，必须开启"开始MOD后自动删除滚动缓存"选项，以在游戏启动前删除滚动缓存。
 
 # 5. 卸载
 
@@ -286,7 +307,7 @@ Version is too old请下载最新版本
 
 ## 8.24. 我忘了用户名和邮箱
 
-请查阅之前发给你的邮件，标题为Your MSFS2020 Map Enhancement License或者Your XP Map Enhancement License。如果实在找不到，可以联系作者解决。
+请查阅之前发给你的邮件，标题为Your MSFS Map Enhancement License或者Your XP Map Enhancement License。如果实在找不到，可以联系作者解决。
 
 ## 8.25. “链接设备”时时候出现错误
 
