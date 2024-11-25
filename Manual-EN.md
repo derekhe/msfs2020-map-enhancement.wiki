@@ -93,11 +93,13 @@ For the same reason, if you switch maps during the flight, you will see the same
 <img width="800" src="https://github.com/user-attachments/assets/4f6816a3-295d-43f0-8cf8-cf6db85335cf"/>
 <img width="800" src="https://github.com/user-attachments/assets/baacbe03-1901-4933-918b-9689d9c5b0a6"/>
 
-If the high LOD option is turned on and the rolling cache has MSFS original data, because high LOD has 512*512 resolution, and the original data is 256*256 resolution, it will cause artifacts like this:
+If the high LOD option is turned on, because high LOD has 512*512 resolution, and the original data is 256*256 resolution, it will cause artifacts like this. I guess it is a DX12 issue because I see this in MSFS2020 as well.
 
 <img width="800" src="https://github.com/user-attachments/assets/f4bf28a4-22bf-4832-83cf-42e810a03aa4"/>
 
 To solve this problem, "Delete rolling cache when start" MUST be turned on to delete the rolling cache before the game starts.
+
+High LOD option in MSFS2024 does not take any effect even it is turned on.
 
 # 5. How to obtain a license for pro maps
 
