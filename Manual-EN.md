@@ -271,8 +271,12 @@ Please adjust the terrain LOD, usually around 200 for better results.
 ![alt text](terrain-lod.png)
 
 ## 8.12. The map is the original one provided by Microsoft.
+If the load number is increasing, it indicates the mod is working.
 
-Please make sure to open this software first, and then open Flight Simulator. The order cannot be reversed.
+* Please make sure to open this software first, and then open Flight Simulator. The order cannot be reversed.
+* Ensure the rolling cache is deleted before running the game.
+* Some areas are covered by photogrammetry or meshes (MSFS2024), which overlay the satellite images. You can try turning off the photogrammetry to see the changes.
+* Try different locations to observe any differences.
 
 ## 8.13. The map becomes offline map
 
