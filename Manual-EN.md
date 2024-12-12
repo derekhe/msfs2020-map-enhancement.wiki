@@ -5,9 +5,9 @@
 - [1. What is MSFS Map Enhancement?](#1-what-is-msfs-map-enhancement)
 - [2. Software download and update](#2-software-download-and-update)
 - [3. Usage](#3-usage)
-- [4. Known issues for MSFS2024](#4-known-issues-for-msfs2024)
-  - [4.1. Rolling cache impact](#41-rolling-cache-impact)
-  - [4.2. Blurry ground when flying above 10000 feet](#42-blurry-ground-when-flying-above-10000-feet)
+- [4. MSFS2024 Image Quality Issues](#4-msfs2024-image-quality-issues)
+  - [4.1. Image Issues Caused by Rolling Cache](#41-image-issues-caused-by-rolling-cache)
+  - [4.2. Blurry Images](#42-blurry-images)
 - [5. How to obtain a license for pro maps](#5-how-to-obtain-a-license-for-pro-maps)
 - [6. Uninstall](#6-uninstall)
 - [7. Update](#7-update)
@@ -68,10 +68,15 @@ GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
 
 1. Make sure the flight simulator is **NOT** running, otherwise the loading will not be successful. Before clicking the Start button in the MOD, flight simulation cannot be started, otherwise problems such as loading issue and blurry texture will occur.
 2. Open the MSFS Map Enhancement software and setup the options correctly. 
-   1. **MSFS2024**: Make sure setup the rolling cache folder correctly and setup the auto deletion of rolling cache.
-3. Back in the home page, choose your favourite map. If you don't know which one to choose, you can choose `Bing Map (Latest)` or `ArcGIS`. 
-4. If everything is normal, the `Loaded value` in `Network` will gradually increase. At this time, enter the main interface of the game, and the latest map will be displayed. Loaded will continue to increase when dragging the map. If the error keeps growing, there is something wrong with the network configuration. 
-5. The bottom column of the software interface contains the currently loaded image information and whether it is High LOD (high definition). 
+3. Delete rolling cache when start
+   1. [2024] Enable "Delete rolling cache when start" and set the "Game rolling cache path". If unsure, click "Default". Note:
+      1. If you changed the rolling cache path in game settings, you must set it here to match exactly, otherwise visual glitches may occur.
+      2. If you want to benefit from the in-game rolling cache (faster game loading etc.), you can manually delete the rolling cache file (ROLLINGCACHE.CCC) before using this MOD. After that, you cannot use the original map tiles. This way you don't need to delete the rolling cache every time.
+      3. <img width="600" src="https://github.com/user-attachments/assets/cfffaef6-4435-4952-bec7-be56e0610fd9">
+   2. [2020] Please **disable** this option, otherwise errors will occur.
+4. Back in the home page, choose your favourite map. If you don't know which one to choose, you can choose `Bing Map (Latest)` or `ArcGIS`. 
+5. If everything is normal, the `Loaded value` in `Network` will gradually increase. At this time, enter the main interface of the game, and the latest map will be displayed. Loaded will continue to increase when dragging the map. If the error keeps growing, there is something wrong with the network configuration. 
+6. The bottom column of the software interface contains the currently loaded image information and whether it is High LOD (high definition). 
 `NETWORK` contains the current network status, and Loaded refers to how many pictures have been loaded. If an Error occurs, there is a problem with the network configuration.
 1. After entering the game, you must do the following, otherwise the map will not be loaded, the map will be confused, or the game will even crash.
 2. Make sure you are **online** in the main interface
@@ -82,38 +87,35 @@ GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
 1. Rolling cache setup
    1. For **MSFS2020**: The `Rolling cache` can be turned on. If you have image quality problems, you can turn it off or clear the cache.
    <img width="600" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/81b09ff6-553e-486d-afd3-75b86241031f">
-   2. For **MSFS2024**, there is no option to turn off or clear the rolling cache, please turn on the "Delete rolling cache when start" option
-   <img width="600" src="https://github.com/user-attachments/assets/cfffaef6-4435-4952-bec7-be56e0610fd9">
+   2. For **MSFS2024**, there is no option to turn off or clear the rolling cache, please refer to previous step to setup properly.
 
 2. Now you can play the game smoothly. If you have any problems, please jump to FAQ Guide
 
-# 4. Known issues for MSFS2024
+# 4. MSFS2024 Image Quality Issues
 
-## 4.1. Rolling cache impact
+## 4.1. Image Issues Caused by Rolling Cache
 
-MSFS2024 doesn't have an option to clear or disable the rolling cache, so if you play with the original maps and then start using this mod, the old data will mix with other satellite images.
+The following issues are caused by the game's rolling cache. MSFS2024 doesn't have options to clear or disable rolling cache, so if you play with original map tiles first and then use this MOD, the old data will mix with other satellite images.
 
-For the same reason, if you switch maps during the flight, you will see the same result.
+For the same reason, if you switch maps during flight, you'll see similar results.
 
 <img width="400" src="https://github.com/user-attachments/assets/cbca1dee-d884-459d-b407-e6b1f9cdca5e"/>
 <img width="400" src="https://github.com/user-attachments/assets/4f6816a3-295d-43f0-8cf8-cf6db85335cf"/>
 <img width="400" src="https://github.com/user-attachments/assets/baacbe03-1901-4933-918b-9689d9c5b0a6"/>
 
-If the high LOD option is turned on, because high LOD has 512*512 resolution, and the original data is 256\*256 resolution, it will cause artifacts like this.
+If you enable the high LOD option, and the rolling cache contains original MSFS data, visual issues like the following will occur because high LOD resolution is 512 * 512 while original data resolution is 256 * 256:
 
 <img width="400" src="https://github.com/user-attachments/assets/f4bf28a4-22bf-4832-83cf-42e810a03aa4"/>
 
-To solve this problem, "Delete rolling cache when start" MUST be turned on to delete the rolling cache before the game starts.
+To fix this issue, you must enable the "Auto delete rolling cache after MOD activation" option to delete the rolling cache before game launch.
 
-## 4.2. Blurry ground when flying above 10000 feet
+## 4.2. Blurry Images
 
-MSFS2024 has a auto adjust graphic options feature, which will auto adjust the graphics settings to keep the FPS. This auto adjust will result in lower texture resolution. Please turn off this option to have better resolution.
-
-Adjust the Terrian LOD in game's graphics setting above 200 will give you a better result.
-
-In the mod, turn on "Enable High LOD" and turn off other options so that you can always have High LOD.
-
+1. MSFS2024's ground textures are indeed lower quality than MSFS2020. This is a known issue that needs to be fixed by the developer.
+1. MSFS2024 has a dynamic setting to maintain frame rate. If enabled, it will automatically adjust image quality, causing reduced visual quality. Please disable this option.
+1. For clearer high-altitude images, enable "Enable Enhanced HD" in the software, which can improve this issue to some extent.
 <img width="500" src="https://github.com/user-attachments/assets/1fe1e505-77ed-430f-98d6-38de09f78bf4"/>
+1. In game, set terrain detail level above 200, such as 250 or 300. Setting it too high may cause stuttering.
 
 # 5. How to obtain a license for pro maps
 

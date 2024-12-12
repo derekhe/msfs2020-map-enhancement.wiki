@@ -80,11 +80,16 @@ GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
 <img src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/a4b45be2-1f1c-4792-8dd3-557083135083" width="400px"/>
 
 1. 打开MSFS Map Enhancement软件
-1. 【2024】设置好“开启MOD后自动删除滚动缓存”，设置好“MSFS2024游戏内滚动缓存路径”。不确定的话按“默认”。如果你改动了游戏内的滚动缓存路径的设置，这里必须要设置成和游戏内一致的，否则会出现花屏等问题。
-1. 回到第一个界面，第一个选项框选高清地图，第二个地图是**飞国外自动切换的地图**。建议国外图先选**微软必应最新版 或者 ArcGIS**，避免各种代理问题。<br/>
+1. 设置“开启MOD后自动删除滚动缓存”
+   1. 【2024】开启“开启MOD后自动删除滚动缓存”，设置好“MSFS2024游戏内滚动缓存路径”。不确定的话按“默认”。注意：
+      1. 如果你改动了游戏内的滚动缓存路径的设置，这里必须要设置成和游戏内一致的，否则会出现花屏等问题。
+      2. 如果你想享受游戏内滚动缓存带来的好处（更快的游戏加载速度等），可以在使用本MOD前，可以手动删除游戏内滚动缓存文件（ROLLINGCACHE.CCC），后续不可使用原始的地图，这样可以不用每次都删除滚动缓存。
+      3. <img width="600" src="https://github.com/user-attachments/assets/a6c8ed92-3787-4350-8b40-8fd41a602d0e"/>
+   2. 【2020】请**关闭**此选项，否则会报错。
+2. 回到第一个界面，第一个选项框选高清地图，第二个地图是**飞国外自动切换的地图**。建议国外图先选**微软必应最新版 或者 ArcGIS**，避免各种代理问题。<br/>
 <img alt="image" src="https://github.com/user-attachments/assets/565827b1-ba68-4967-9d1c-c3b189fcadf1" width="400px"><br/>
 注意：第二个地图如果是“谷歌地图”或者“苹果地图”，均需要**正确配置科学上网代理**。配置好后，请点击“开始”。
-2. 如果需要使用Pro地图，请在“许可证“界面中填入你在上面填写的邮箱和用户名，然后“链接设备”即可。成功后能够看到许可证信息。<br/>
+1. 如果需要使用Pro地图，请在“许可证“界面中填入你在上面填写的邮箱和用户名，然后“链接设备”即可。成功后能够看到许可证信息。<br/>
 <img src="https://github.com/user-attachments/assets/57f0644e-5390-44c7-8903-58d59375d7c4" width="400px"/>
 
 1. 如果一切正常，“已加载”会变为1或者4，这时候进入游戏主界面，地图会呈现最新地图，拖动地图的时候“已加载”会不断增长。最新版中，当“加载错误”小于1000的时候不会显示，如果出现“加载错误”并在不断增长，说明网络配置有问题。<br/><img alt="image" src="https://github.com/user-attachments/assets/23166341-68cf-4097-8247-e53121bda7aa" width="400px">
@@ -96,8 +101,7 @@ GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
    1. Rolling cache(滚动缓存）
       1. MSFS2020可以开启，可以加速游戏载入。如果你开了Rolling Cache并且需要切换地图，请尝试清理缓存。如果出现其他地图相关的问题，请首先尝试清理缓存。
 <img width="600" alt="image" src="https://github.com/derekhe/msfs2020-map-enhancement/assets/1734077/81b09ff6-553e-486d-afd3-75b86241031f">
-      1. MSFS2024无法关闭及清理滚动缓存，必须要打开“开始MOD后自动删除滚动缓存”选项：
-<img width="600" src="https://github.com/user-attachments/assets/a6c8ed92-3787-4350-8b40-8fd41a602d0e"/>
+      1. MSFS2024无法关闭及清理滚动缓存，请参见前面的步骤设置。
 
 1. 现在可以顺利的游戏了，如有问题，请继续看后面。
 
@@ -121,13 +125,11 @@ GitHub: https://github.com/derekhe/msfs2020-map-enhancement/releases
 
 ## 5.2. 高空图像不清晰
 
-MSFS2024图像质量有一个保持帧率的动态设置，如果该开关打开，则会自动调整画面质量，导致画面质量降低，请关闭此选项。
-
-如果需要高空图像清晰，则需要在软件中打开“启动增强高清”
-
-<img width="600" src="https://github.com/user-attachments/assets/cc95507f-1f8d-4bbf-8093-5156899ec1ce"/>
-
-在游戏中将地形细节调节到200以上，例如250或者300。如果过高的话会导致卡顿。
+1. MSFS2024的地面图像贴图确实不如MSFS2020，这是一个已知问题，需要官方修复。
+1. MSFS2024图像质量有一个保持帧率的动态设置，如果该开关打开，则会自动调整画面质量，导致画面质量降低，请关闭此选项。
+1. 如果需要高空图像清晰，则需要在软件中打开“启动增强高清”，能够在一定程度上改善此问题。
+   <img width="600" src="https://github.com/user-attachments/assets/cc95507f-1f8d-4bbf-8093-5156899ec1ce"/>
+1. 在游戏中将地形细节调节到200以上，例如250或者300。如果过高的话会导致卡顿。
 
 # 6. 卸载
 
