@@ -130,12 +130,15 @@ If you experience any problems after uninstalling, please delete the following f
 
 Remove the following lines in the hosts file located in `C:\Windows\System32\drivers\etc` folder
 ```shell
-127.0.0.1 t0.ssl.ak.tiles.virtualearth.net
-127.0.0.1 t1.ssl.ak.tiles.virtualearth.net
-127.0.0.1 t2.ssl.ak.tiles.virtualearth.net
-127.0.0.1 t3.ssl.ak.tiles.virtualearth.net
 127.0.0.1 kh.ssl.ak.tiles.virtualearth.net
+127.0.0.1 t3.ssl.ak.tiles.virtualearth.net
+127.0.0.1 t2.ssl.ak.tiles.virtualearth.net
+127.0.0.1 t1.ssl.ak.tiles.virtualearth.net
+127.0.0.1 t0.ssl.ak.tiles.virtualearth.net
 127.0.0.1 khstorelive.azureedge.net
+127.0.0.1 cdn-shared-wca-endpoint.azureedge.net
+127.0.0.1 sunriseworld.akamaized.net
+
 ```
 
 # 7. Update

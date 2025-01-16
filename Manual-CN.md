@@ -307,12 +307,14 @@ https://www.bilibili.com/video/BV1HL411r7hn/?share_source=copy_web&vd_source=f15
 如果不行，删除：C:\Windows\System32\drivers\etc\hosts file中的这些行
 
 ```
-127.0.0.1 t0.ssl.ak.tiles.virtualearth.net
-127.0.0.1 t1.ssl.ak.tiles.virtualearth.net
-127.0.0.1 t2.ssl.ak.tiles.virtualearth.net
-127.0.0.1 t3.ssl.ak.tiles.virtualearth.net
 127.0.0.1 kh.ssl.ak.tiles.virtualearth.net
+127.0.0.1 t3.ssl.ak.tiles.virtualearth.net
+127.0.0.1 t2.ssl.ak.tiles.virtualearth.net
+127.0.0.1 t1.ssl.ak.tiles.virtualearth.net
+127.0.0.1 t0.ssl.ak.tiles.virtualearth.net
 127.0.0.1 khstorelive.azureedge.net
+127.0.0.1 cdn-shared-wca-endpoint.azureedge.net
+127.0.0.1 sunriseworld.akamaized.net
 ```
 
 然后重启电脑
@@ -369,7 +371,7 @@ Version is too old请下载最新版本
 
 * 超过时间了，到时候再重新购买即可
 * 更换CPU硬盘、重装系统等可能造成许可证无效，请直接在许可证页面重新绑定即可。
-* 你自己填的表验证不过导致，例如淘宝付款时一个月的，确选了一年的授权
+* 你自己填的表验证不过导致，例如淘宝付款时一个月的，却选了一年的授权，被列入黑名单了。
 
 ## 8.28. 我忘了用户名和邮箱
 
