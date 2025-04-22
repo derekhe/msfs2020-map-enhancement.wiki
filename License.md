@@ -1,0 +1,1 @@
+Please visit: [www.aiflygo.com](https://www.aiflygo.com/docs/license/)
